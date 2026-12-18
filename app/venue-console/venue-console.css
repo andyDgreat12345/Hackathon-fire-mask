@@ -1,0 +1,42 @@
+.fc-console{min-height:100vh;background:#eef4f6;color:#15313e;font:16px/1.55 system-ui,sans-serif}
+.fc-console *{box-sizing:border-box}.fc-console header{display:flex;justify-content:space-between;gap:12px;padding:15px clamp(16px,4vw,55px);border-bottom:1px solid #cfdee5}
+.fc-console a{color:#0b4e68}.fc-main{max-width:1220px;margin:auto;padding:25px clamp(14px,3vw,32px)}
+.fc-main h1{font-size:clamp(27px,4vw,44px);margin:5px 0}
+.fc-main p{margin:7px 0 12px}.fc-actions{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:10px 0}
+.fc-actions button{padding:7px 10px;border:1px solid #7095a4;border-radius:6px;background:#fff;color:#15313e;cursor:pointer;font:inherit;font-size:14px}
+.fc-actions button[aria-pressed=true]{background:#145a63;color:#fff}.fc-actions button:disabled{opacity:.58;cursor:default}
+.fc-actions label{display:flex;align-items:center;gap:4px;padding-right:7px;font-size:14px}
+.fc-layout{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);gap:12px}.fc-layout section{min-width:0;padding:14px;border:1px solid #c4d6de;border-radius:8px;background:white}
+.fc-layout h2{font-size:18px;margin:6px 0 10px}.fc-coordinate{display:grid;background:#e9f5f3;padding:8px 10px;border-radius:5px}
+.fc-coordinate span{font-size:13px}.fc-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.fc-fields label{display:grid;font-size:13px}.fc-fields input{width:100%;padding:6px 8px;border:1px solid #a9bcc8;border-radius:5px;font:inherit}
+@media(max-width:760px){.fc-layout{grid-template-columns:1fr}}
+
+.fc-delivery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.fc-delivery>div{display:grid;gap:2px;min-width:0;padding:8px 10px;border:1px solid #9ebdc7;border-radius:6px;background:#f8fbfc}
+.fc-delivery span{font-size:14px}.fc-delivery small{color:#326065}
+@media(max-width:630px){.fc-delivery{grid-template-columns:1fr}}
+
+.fc-actions .fc-submit{background:#145a63;color:#fff;border-color:#145a63;font-weight:650}
+.fc-table-wrap{overflow-x:auto}.fc-table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+.fc-table th,.fc-table td{padding:5px 5px;border-bottom:1px solid #d6e3e8;white-space:nowrap}
+.fc-table th small{font-size:11px;color:#496774;font-weight:400}.fc-table input[type=number]{width:100%;min-width:56px;max-width:110px}
+.fc-table input[type=checkbox],.fc-fix input{accent-color:#145a63;width:16px;height:16px;vertical-align:middle}
+.fc-table input[type=number],.fc-alarm-fields select{padding:6px;border:1px solid #a9bcc8;border-radius:5px;background:#fff;color:#15313e;font:inherit}
+.fc-mask-pick{padding:4px 5px;border:1px solid transparent;border-radius:4px;background:transparent;color:#0b4e68;font:inherit;font-weight:650;cursor:pointer}
+.fc-mask-pick[aria-pressed=true]{border-color:#a4c9c5;background:#e3f2f0}
+.fc-alarm-fields{display:grid;gap:9px}.fc-alarm-fields label{display:grid;gap:3px;font-size:14px;font-weight:650}
+.fc-alarm-fields select{min-width:0;width:100%;font-weight:400}
+.fc-note{font-size:14px;color:#3d5a66}.fc-details{margin-top:13px;font-size:14px}
+.fc-details summary{font-weight:650;color:#205666;cursor:pointer}.fc-fix{display:block;margin-bottom:8px}
+.fc-message,.fc-outcome{padding:7px 10px;border-radius:5px}.fc-message{background:#fff0d9;color:#67390e}
+.fc-outcome{background:#e0efe9;color:#1d514a}
+.fc-packet pre{max-height:300px;overflow:auto;padding:10px;border-radius:5px;background:#15313e;color:#d7f5ed;font-size:12px}
+@media(max-width:410px){.fc-table th,.fc-table td{padding-inline:3px}.fc-table{font-size:13px}.fc-table th small{display:block}}
+.fc-emergency{margin-top:12px;padding:10px 14px;border:1px solid #ca9b7d;border-radius:8px;background:#fff1e6;color:#5c3020}
+.fc-emergency h2{margin:0 0 5px;font-size:16px}
+.fc-emergency ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:6px;margin:0;padding:0;list-style:none}
+.fc-emergency li{display:grid;gap:2px;padding:5px 6px;background:#fffaf6;border:1px solid #e6cec0;border-radius:5px;font-size:13px}
+.fc-emergency li small{font-size:12px}
+.fc-clearance{padding:10px 12px;border:1px solid #c69b7c;border-radius:6px;background:#fff0e2}
+.fc-clearance input{width:100%;padding:6px;border:1px solid #a9bcc8;border-radius:5px;font:inherit}

@@ -1,0 +1,17 @@
+{
+  "total": 24,
+  "baseline": {
+    "correctSingle": 14,
+    "wrongSingle": 4,
+    "possible": 2,
+    "unknown": 4,
+    "matchingDecision": 12
+  },
+  "checked": {
+    "correctSingle": 6,
+    "wrongSingle": 2,
+    "possible": 2,
+    "unknown": 14,
+    "matchingDecision": 22
+  }
+}

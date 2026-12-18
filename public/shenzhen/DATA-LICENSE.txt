@@ -1,0 +1,15 @@
+Futian building footprints
+
+The GeoJSON is a coordinate-converted and geographically filtered extract of
+GlobalBuildingAtlas GBA.ODbLPolygon by Zhu et al. (2025). It includes OpenStreetMap
+and Microsoft building data. © OpenStreetMap contributors where applicable.
+Dataset: https://huggingface.co/datasets/zhu-xlab/GBA.ODbLPolygon
+Source tile: asiaeast/e110_n25_e115_n20.geojson
+DOI: https://doi.org/10.5194/essd-17-6647-2025
+License for the extract: Open Data Commons Open Database License 1.0
+https://opendatacommons.org/licenses/odbl/1-0/
+
+The map image is rendered from the included extract. The bounding box and
+projection conversion are reused from Fire Mask Floor Lab. The 1,521 footprints
+match the count in the original import summary. Modeled roof heights are absent.
+The replay scenario, tower markers, GPS fixes and floor profiles are fictional.

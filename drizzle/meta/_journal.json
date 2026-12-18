@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1792157545332,
+      "tag": "0000_daily_the_call",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1792160655451,
+      "tag": "0001_absent_galactus",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1794669068366,
+      "tag": "0002_shenzhen_training_incidents",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1795496818447,
+      "tag": "0003_regular_expediter",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1795500237214,
+      "tag": "0004_giant_surge",
+      "breakpoints": true
+    }
+  ]
+}

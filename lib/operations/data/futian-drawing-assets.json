@@ -1,0 +1,317 @@
+[
+  {
+    "file": "lianhuashan-exhibition-center.webp",
+    "width": 1700,
+    "height": 1202,
+    "label": "Exhibition center floor plan",
+    "sourceFile": "01-lianhuashan-exhibition-center.jpg",
+    "sourceSize": [
+      1700,
+      1202
+    ],
+    "sourceSHA256": "2adf6b0a1a1a4df9abaeccfb6e5373328f637beefa60272216000b369975a7f9",
+    "source": "https://www.gooood.cn/shenzhen-lianhuashan-park-exhibition-center.htm",
+    "credit": "Shenzhen Huahui Design",
+    "sourceCrop": [
+      0,
+      0,
+      1700,
+      1202
+    ],
+    "presentation": "published whole sheet"
+  },
+  {
+    "file": "lianhuashan-exhibition-center-detail.webp",
+    "width": 977,
+    "height": 813,
+    "label": "Drawing detail",
+    "sourceFile": "01-lianhuashan-exhibition-center.jpg",
+    "sourceSize": [
+      1700,
+      1202
+    ],
+    "sourceSHA256": "2adf6b0a1a1a4df9abaeccfb6e5373328f637beefa60272216000b369975a7f9",
+    "source": "https://www.gooood.cn/shenzhen-lianhuashan-park-exhibition-center.htm",
+    "credit": "Shenzhen Huahui Design",
+    "sourceCrop": [
+      388,
+      260,
+      1365,
+      1073
+    ],
+    "presentation": "sheet detail"
+  },
+  {
+    "file": "xiangmi-science-library.webp",
+    "width": 1870,
+    "height": 3000,
+    "label": "Four plan views on the published sheet. Floor numbers are unlabeled.",
+    "sourceFile": "02-xiangmi-science-library.jpg",
+    "sourceSize": [
+      2000,
+      3209
+    ],
+    "sourceSHA256": "0ce4b03e0fc84f296f3165fe5fd1985bb7679a5a874a31d926840d92bc5034b4",
+    "source": "https://www.archdaily.com/900300/xiangmi-park-science-library-mla-plus",
+    "credit": "MLA+",
+    "sourceCrop": [
+      0,
+      0,
+      2000,
+      3209
+    ],
+    "presentation": "published whole sheet"
+  },
+  {
+    "file": "xiangmi-science-library-upper-left.webp",
+    "width": 713,
+    "height": 813,
+    "label": "Upper left plan on published sheet",
+    "sourceFile": "02-xiangmi-science-library.jpg",
+    "sourceSize": [
+      2000,
+      3209
+    ],
+    "sourceSHA256": "0ce4b03e0fc84f296f3165fe5fd1985bb7679a5a874a31d926840d92bc5034b4",
+    "source": "https://www.archdaily.com/900300/xiangmi-park-science-library-mla-plus",
+    "credit": "MLA+",
+    "sourceCrop": [
+      481,
+      625,
+      1194,
+      1438
+    ],
+    "presentation": "sheet detail"
+  },
+  {
+    "file": "xiangmi-science-library-upper-right.webp",
+    "width": 662,
+    "height": 813,
+    "label": "Upper right plan on published sheet",
+    "sourceFile": "02-xiangmi-science-library.jpg",
+    "sourceSize": [
+      2000,
+      3209
+    ],
+    "sourceSHA256": "0ce4b03e0fc84f296f3165fe5fd1985bb7679a5a874a31d926840d92bc5034b4",
+    "source": "https://www.archdaily.com/900300/xiangmi-park-science-library-mla-plus",
+    "credit": "MLA+",
+    "sourceCrop": [
+      1338,
+      625,
+      2000,
+      1438
+    ],
+    "presentation": "sheet detail"
+  },
+  {
+    "file": "xiangmi-science-library-lower-left.webp",
+    "width": 762,
+    "height": 850,
+    "label": "Lower left plan on published sheet",
+    "sourceFile": "02-xiangmi-science-library.jpg",
+    "sourceSize": [
+      2000,
+      3209
+    ],
+    "sourceSHA256": "0ce4b03e0fc84f296f3165fe5fd1985bb7679a5a874a31d926840d92bc5034b4",
+    "source": "https://www.archdaily.com/900300/xiangmi-park-science-library-mla-plus",
+    "credit": "MLA+",
+    "sourceCrop": [
+      194,
+      2359,
+      956,
+      3209
+    ],
+    "presentation": "sheet detail"
+  },
+  {
+    "file": "xiangmi-science-library-lower-right.webp",
+    "width": 731,
+    "height": 850,
+    "label": "Lower right plan on published sheet",
+    "sourceFile": "02-xiangmi-science-library.jpg",
+    "sourceSize": [
+      2000,
+      3209
+    ],
+    "sourceSHA256": "0ce4b03e0fc84f296f3165fe5fd1985bb7679a5a874a31d926840d92bc5034b4",
+    "source": "https://www.archdaily.com/900300/xiangmi-park-science-library-mla-plus",
+    "credit": "MLA+",
+    "sourceCrop": [
+      1269,
+      2359,
+      2000,
+      3209
+    ],
+    "presentation": "sheet detail"
+  },
+  {
+    "file": "xiangmi-chinese-hall.webp",
+    "width": 1223,
+    "height": 823,
+    "label": "Ceremony hall floor plan",
+    "sourceFile": "03-xiangmi-chinese-hall.jpg",
+    "sourceSize": [
+      1223,
+      823
+    ],
+    "sourceSHA256": "e971c26f0c4c825ac1042ef8d5a0a7f6c9a9500443df38922c5d70db2c1db8c8",
+    "source": "https://www.archiposition.com/items/20180525111621",
+    "credit": "NODE Architecture & Urbanism",
+    "sourceCrop": [
+      0,
+      0,
+      1223,
+      823
+    ],
+    "presentation": "published whole sheet"
+  },
+  {
+    "file": "xiangmi-chinese-hall-detail.webp",
+    "width": 512,
+    "height": 416,
+    "label": "Drawing detail",
+    "sourceFile": "03-xiangmi-chinese-hall.jpg",
+    "sourceSize": [
+      1223,
+      823
+    ],
+    "sourceSHA256": "e971c26f0c4c825ac1042ef8d5a0a7f6c9a9500443df38922c5d70db2c1db8c8",
+    "source": "https://www.archiposition.com/items/20180525111621",
+    "credit": "NODE Architecture & Urbanism",
+    "sourceCrop": [
+      503,
+      117,
+      1015,
+      533
+    ],
+    "presentation": "sheet detail"
+  },
+  {
+    "file": "xiangmi-western-hall.webp",
+    "width": 1500,
+    "height": 1055,
+    "label": "Ceremony hall floor plan",
+    "sourceFile": "04-xiangmi-western-hall.jpg",
+    "sourceSize": [
+      1500,
+      1055
+    ],
+    "sourceSHA256": "bb870673d295343c308850d245d27220dc4f102235ec48325a9406ee8dcfe4ab",
+    "source": "https://www.archiposition.com/items/20180525111621",
+    "credit": "NODE Architecture & Urbanism",
+    "sourceCrop": [
+      0,
+      0,
+      1500,
+      1055
+    ],
+    "presentation": "published whole sheet"
+  },
+  {
+    "file": "xiangmi-western-hall-detail.webp",
+    "width": 684,
+    "height": 331,
+    "label": "Drawing detail",
+    "sourceFile": "04-xiangmi-western-hall.jpg",
+    "sourceSize": [
+      1500,
+      1055
+    ],
+    "sourceSHA256": "bb870673d295343c308850d245d27220dc4f102235ec48325a9406ee8dcfe4ab",
+    "source": "https://www.archiposition.com/items/20180525111621",
+    "credit": "NODE Architecture & Urbanism",
+    "sourceCrop": [
+      511,
+      389,
+      1195,
+      720
+    ],
+    "presentation": "sheet detail"
+  },
+  {
+    "file": "xiangmi-wedding-complex-ground.webp",
+    "width": 1280,
+    "height": 967,
+    "label": "Ground-floor plan of the two halls and their shared courtyard complex",
+    "sourceFile": "05-xiangmi-wedding-complex-ground.jpg",
+    "sourceSize": [
+      1280,
+      967
+    ],
+    "sourceSHA256": "affd6a343a43bb387126f1814b330d4a9f076aca7f11871b87a023b96e0785e9",
+    "source": "https://www.archiposition.com/items/20180525111621",
+    "credit": "NODE Architecture & Urbanism",
+    "sourceCrop": [
+      0,
+      0,
+      1280,
+      967
+    ],
+    "presentation": "published whole sheet"
+  },
+  {
+    "file": "mocape-plus-10m.webp",
+    "width": 1700,
+    "height": 1450,
+    "label": "Published design elevation +10 m",
+    "sourceFile": "06-mocape-plus-10m.jpg",
+    "sourceSize": [
+      1700,
+      1450
+    ],
+    "sourceSHA256": "c82224345e9938fe0d47d6c1d87d98a13929ab578346b8bc1ac45a09d608f16c",
+    "source": "https://www.gooood.cn/en/in-progress-museum-of-contemporary-art-planning-exhibition-shenzhen-china-by-coop-himmelblau.htm",
+    "credit": "Coop Himmelb(l)au",
+    "sourceCrop": [
+      0,
+      0,
+      1700,
+      1450
+    ],
+    "presentation": "published whole sheet"
+  },
+  {
+    "file": "mocape-plus-30m.webp",
+    "width": 1700,
+    "height": 1378,
+    "label": "Published design elevation +30 m",
+    "sourceFile": "07-mocape-plus-30m.jpg",
+    "sourceSize": [
+      1700,
+      1378
+    ],
+    "sourceSHA256": "7ddf72616d71dc5ab213514cd3c57fb150ff68e1d5c24727e9bd322f256701eb",
+    "source": "https://www.gooood.cn/en/in-progress-museum-of-contemporary-art-planning-exhibition-shenzhen-china-by-coop-himmelblau.htm",
+    "credit": "Coop Himmelb(l)au",
+    "sourceCrop": [
+      0,
+      0,
+      1700,
+      1378
+    ],
+    "presentation": "published whole sheet"
+  },
+  {
+    "file": "convention-center-2f.webp",
+    "width": 3000,
+    "height": 2122,
+    "label": "Second floor (2F), venue-published plan",
+    "sourceFile": "08-convention-center-2f.jpg",
+    "sourceSize": [
+      4516,
+      3195
+    ],
+    "sourceSHA256": "83d62d5a85fc326b4d12e071e4c23069c291849a0f1f907d0aceba76731da8bd",
+    "source": "https://www.szcec.com/szcec/cn-download/download/index.html",
+    "credit": "Shenzhen Convention & Exhibition Center",
+    "sourceCrop": [
+      0,
+      0,
+      4516,
+      3195
+    ],
+    "presentation": "published whole sheet"
+  }
+]

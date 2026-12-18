@@ -1,0 +1,35 @@
+{
+  "scope": "Held-out synthetic 12-packet windows only",
+  "model_version": "synthetic-anomaly-forest-v1",
+  "windows": 1260,
+  "counts": {
+    "model": {
+      "tp": 236,
+      "fp": 0,
+      "tn": 900,
+      "fn": 124,
+      "recall": 0.6555555555555556,
+      "precision": 1,
+      "false_positive_window_rate": 0
+    },
+    "rules_window": {
+      "tp": 240,
+      "fp": 0,
+      "tn": 900,
+      "fn": 120,
+      "recall": 0.6666666666666666,
+      "precision": 1,
+      "false_positive_window_rate": 0
+    },
+    "research_union": {
+      "tp": 323,
+      "fp": 0,
+      "tn": 900,
+      "fn": 37,
+      "recall": 0.8972222222222223,
+      "precision": 1,
+      "false_positive_window_rate": 0
+    }
+  },
+  "note": "The union is an offline research comparison. Runtime model scores remain shadow-only and do not open/close SOS or replace existing rules."
+}

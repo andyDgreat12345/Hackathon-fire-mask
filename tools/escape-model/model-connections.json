@@ -1,0 +1,16 @@
+{
+  "kit-house": {
+    "start": 76214,
+    "exits": {"27013":"Front door","31079":"Terrace door"},
+    "stairs": {"14502":[33774,76214]},
+    "openings": {"77324":[5.9,4.01],"77395":[4.695,2.2],"77636":[4.2,4.01]},
+    "labels": {"20909":"Bedroom","21283":"Bathroom","21640":"Study","33774":"Living room","34191":"Entry corridor","34763":"Kitchen","76214":"Upper gallery"}
+  },
+  "kit-office": {
+    "start": 187346,
+    "exits": {"90012":"Main entrance"},
+    "stairs": {"22131":[30377,81007],"58306":[81007,128271],"124264":[128271,187346],"177032":[187346,227340]},
+    "openings": {},
+    "labels": {"30377":"Basement stair hall","81007":"Ground-floor lobby","128271":"First-floor stair hall","187346":"Second-floor stair hall","227340":"Top-floor stair hall"}
+  }
+}

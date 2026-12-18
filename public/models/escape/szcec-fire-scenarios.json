@@ -1,0 +1,6 @@
+[
+  {"id":"clear","label":"No mapped fire","rect":null},
+  {"id":"west","label":"Fire at the west doorway","rect":[366,1207,549,1363]},
+  {"id":"north","label":"Fire at the north doorway","rect":[539,846,624,952]},
+  {"id":"central","label":"Fire across both approaches","rect":[545,1070,714,1250]}
+]

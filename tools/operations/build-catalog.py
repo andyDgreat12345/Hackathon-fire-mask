@@ -1,0 +1,19 @@
+"""Exact-ID enrichment of the preserved WGS84 footprint extract; no spatial guess join."""
+import argparse,json,hashlib,datetime,re
+from pathlib import Path
+p=argparse.ArgumentParser();p.add_argument('--evidence',type=Path,required=True);a=p.parse_args()
+source=Path('public/shenzhen/futian-footprints.geojson');raw=source.read_bytes();g=json.loads(raw);e=json.loads(a.evidence.read_text());records=[];counter={'height':0,'reported':0}
+for f in g['features']:
+ props=f['properties'];key=props['source']+props['id']+props['region'];v=e['records'].get(key,{});osm=v.get('osm') or {};tags=osm.get('tags',{});points=f['geometry']['coordinates'][0][:-1];ev=[]
+ h=v.get('height_m');reported_h=None;osm_height=tags.get('height','');m=re.fullmatch(r'\s*(\d+(?:\.\d+)?)\s*(?:m)?\s*',osm_height)
+ if m and 0<float(m[1])<=1000:
+  ev.append({'kind':'community_height','height_m':float(m[1]),'reference':osm.get('source_url'),'unit':'m','status':'community_reported','edited_at':osm.get('last_edited_at')})
+  reported_h=float(m[1]);h=reported_h # Reported geometry is preferred for visualization; both sources remain visible.
+ if h is not None and (not isinstance(h,(int,float)) or h<=0 or h>1000):h=None
+ if v.get('height_m') is not None:ev.append({'kind':'ai_height','height_m':v['height_m'],'reference':'https://huggingface.co/datasets/zhu-xlab/GBA.LoD1','source_var':v.get('source_var'),'uncertainty':'Source var is not a calibrated confidence bound','license':'CC-BY-NC-4.0','source_key':key})
+ levels=v.get('source_reported_floor_count');levels=levels if isinstance(levels,int) and 1<=levels<=300 else None
+ if levels:ev.append({'kind':'community_floor_count','levels':levels,'reference':osm.get('source_url'),'version':osm.get('version'),'edited_at':osm.get('last_edited_at'),'status':'community_reported_not_surveyed'})
+ counter['height']+=h is not None;counter['reported']+=levels is not None
+ records.append({'id':props['source']+'-'+props['id'],'name':tags.get('name:en') or tags.get('name') or 'Building '+props['id'],'source_id':props['id'],'source':props['source'],'region':props['region'],'center':[round(sum(x[i] for x in points)/len(points),7) for i in range(2)],'geometry':f['geometry'],'height_m':h,'ai_height_m':v.get('height_m'),'reported_height_m':reported_h,'height_source':'community_reported' if reported_h is not None else 'ai_model','height_variance':v.get('source_var'),'reported_levels':levels,'floor_labels':[],'evidence':ev})
+meta={'version':'futian-catalog-v2-'+hashlib.sha256(a.evidence.read_bytes()).hexdigest()[:12],'bounds':g['bbox'],'generated_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'records':records,'provenance':[{'source':'GlobalBuildingAtlas ODbL polygons','url':'https://huggingface.co/datasets/zhu-xlab/GBA.ODbLPolygon','license':'ODbL-1.0','sha256':hashlib.sha256(raw).hexdigest(),'source_count':len(records),'geometry_crs':'EPSG:4326/WGS84'}, {'source':'GlobalBuildingAtlas AI heights','url':'https://huggingface.co/datasets/zhu-xlab/GBA.LoD1','license':'CC-BY-NC-4.0; noncommercial research demonstration','acquisition':e.get('gba'),'limitation':'Not current surveyed heights or exact floor labels; source variance is not calibrated confidence'}, {'source':'OpenStreetMap official API exact way IDs','url':'https://www.openstreetmap.org/copyright','license':'ODbL-1.0','acquisition':e.get('osm'),'limitation':'Community reported tags, not independently certified floor counts'}, {'source':'Firemask storey sensitivity envelope','method':'Height ±20%, 0–10m roof/mechanical allowance,2.7–4.5m/storey','status':'Uncalibrated planning estimate, not a learned floor classifier or rescue-position model'}]}
+Path('lib/operations/data/building-catalog.json').write_text(json.dumps(meta,separators=(',',':'))+'\n');print({'buildings':len(records),**counter,'unknown_height':len(records)-counter['height']})

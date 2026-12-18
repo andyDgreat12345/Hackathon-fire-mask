@@ -1,0 +1,351 @@
+{
+  "generated_at": "2026-11-24T05:19:27.010Z",
+  "environment": "Actual public HTTPS retrieval on Andy Mac; not simulated values",
+  "sources": [
+    {
+      "id": "station",
+      "url": "https://weather.121.com.cn/data_cache/szWeather/szOssmo.js",
+      "authority": "深圳市气象局（台）",
+      "documentation_url": "https://weather.sz.gov.cn/v2/",
+      "discovery_script": "https://weather.sz.gov.cn/v2/js/index2-pc.js?v=1.8",
+      "fetched_at": "2026-11-24T05:03:42.703Z",
+      "snapshot_mode": "retrieved_public_data",
+      "raw_file": "station.js",
+      "response_sha256": "3d42ca090483e7b4ff00f0f5d12766f7d313b0d668b83056501a885d46370bb3",
+      "response_bytes": 232,
+      "data": {
+        "cache_generated_at": "2026-11-24T05:02:00.000Z",
+        "observed_at": "2026-11-24T05:00:00.000Z",
+        "station_name": "深圳福田国家基本气象站",
+        "kind": "official_station_observation",
+        "temperature_c": 22.2,
+        "relative_humidity_percent": 66,
+        "rain_24h_mm": 4.5,
+        "wind_direction_degrees": 345,
+        "wind_speed_m_s": 4.2,
+        "wind_raw_field": "wf",
+        "wind_unit_basis": "interpreted from official homepage wind-level thresholds",
+        "interpretation": "One official station; not a mask reading, apartment measurement or local indoor condition."
+      }
+    },
+    {
+      "id": "warnings",
+      "url": "https://weather.121.com.cn/data_cache/szWeather/alarm/szAlarm.js",
+      "authority": "深圳市气象局（台）",
+      "documentation_url": "https://weather.sz.gov.cn/v2/",
+      "discovery_script": "https://weather.sz.gov.cn/v2/js/index2-pc.js?v=1.8",
+      "fetched_at": "2026-11-24T05:03:18.667Z",
+      "snapshot_mode": "retrieved_public_data",
+      "raw_file": "alarm.js",
+      "response_sha256": "2e0fac0252c6f200b2516779f2f2db48393f5a4d5aed2763d81054728abb3de5",
+      "response_bytes": 1047,
+      "data": {
+        "cache_generated_at": "2026-11-24T05:00:00.000Z",
+        "kind": "official_public_warnings",
+        "active_shenzhen": [],
+        "active_shenshan": [],
+        "last_shenzhen_notice": {
+          "text": "【深圳市解除森林火险橙色预警信号】我市出现明显降雨，干燥天气已经缓解，深圳市森林防灭火指挥部和深圳市气象台2026年11月13日23时00分解除全市陆地森林火险橙色预警信号。",
+          "issued_at": "2026-11-13T15:00:00.000Z"
+        },
+        "interpretation": "Empty active arrays mean no current warnings in this source. A historical cancellation notice is not an active alert. Hong Kong xgAlarm is deliberately excluded from Shenzhen counts."
+      }
+    },
+    {
+      "id": "forecast",
+      "url": "https://weather.121.com.cn/data_cache/szWeather/fenquyubao/MESISarea_ft.js",
+      "authority": "深圳市气象局（台）",
+      "documentation_url": "https://weather.sz.gov.cn/v2/",
+      "discovery_script": "https://weather.sz.gov.cn/v2/js/index2-pc.js?v=1.8",
+      "fetched_at": "2026-11-24T05:03:42.969Z",
+      "snapshot_mode": "retrieved_public_data",
+      "raw_file": "forecast.js",
+      "response_sha256": "86082d86f92d8e7a2bf8b2b714a415599e1ca97e8765a6e4fb4a1bb29d207030",
+      "response_bytes": 9839,
+      "data": {
+        "cache_generated_at": "2026-11-24T05:01:01.000Z",
+        "kind": "official_district_forecast",
+        "district": "福田区",
+        "issued_at": "2026-11-24T02:11:25.000Z",
+        "summary_zh": "阴天转多云，部分时间可见阳光",
+        "hours": [
+          {
+            "valid_at": "2026-11-24T04:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 22,
+            "humidity_percent": 85,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "北",
+            "wind_speed_raw": "5",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T05:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 22.4,
+            "humidity_percent": 78,
+            "description": "Cloudy",
+            "description_zh": "多云",
+            "wind_direction_text": "北",
+            "wind_speed_raw": "5",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T06:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 22.8,
+            "humidity_percent": 76,
+            "description": "Cloudy",
+            "description_zh": "多云",
+            "wind_direction_text": "北",
+            "wind_speed_raw": "5",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T07:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 22.2,
+            "humidity_percent": 74,
+            "description": "Cloudy",
+            "description_zh": "多云",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "4.5",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T08:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 20.6,
+            "humidity_percent": 73,
+            "description": "Cloudy",
+            "description_zh": "多云",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "4.5",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T09:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 20,
+            "humidity_percent": 71,
+            "description": "Cloudy",
+            "description_zh": "多云",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "4.5",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T10:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 18.4,
+            "humidity_percent": 70,
+            "description": "Cloudy",
+            "description_zh": "多云",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "4.6",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T11:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 19,
+            "humidity_percent": 67,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "4.6",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T12:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 18,
+            "humidity_percent": 65,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "4.6",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T13:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 17,
+            "humidity_percent": 65,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "4.2",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T14:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 16,
+            "humidity_percent": 64,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "4.2",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T15:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 16,
+            "humidity_percent": 63,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "4.2",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T16:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 16,
+            "humidity_percent": 62,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "3.9",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T17:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 16,
+            "humidity_percent": 60,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "3.9",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T18:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 16,
+            "humidity_percent": 60,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "3.9",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T19:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 15,
+            "humidity_percent": 60,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "3.6",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T20:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 15,
+            "humidity_percent": 60,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "3.6",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T21:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 15,
+            "humidity_percent": 60,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "3.6",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T22:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 15,
+            "humidity_percent": 70,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "3.4",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-24T23:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 15,
+            "humidity_percent": 70,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "3.4",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-25T00:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 16,
+            "humidity_percent": 70,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "3.4",
+            "wind_force_level": "3"
+          },
+          {
+            "valid_at": "2026-11-25T01:00:00.000Z",
+            "issued_at": "2026-11-24T02:11:25.000Z",
+            "temperature_c": 17,
+            "humidity_percent": 70,
+            "description": "Overcast",
+            "description_zh": "阴",
+            "wind_direction_text": "东北",
+            "wind_speed_raw": "3.2",
+            "wind_force_level": "2"
+          }
+        ],
+        "interpretation": "A published district forecast, not station observation or fire prediction. Wind speed is retained raw until its feed unit contract is verified."
+      }
+    },
+    {
+      "id": "eonet",
+      "url": "https://eonet.gsfc.nasa.gov/api/v3/events?category=wildfires&status=open&days=30&bbox=111.5,24.5,116.5,21.5&limit=25",
+      "authority": "NASA EONET",
+      "documentation_url": "https://eonet.gsfc.nasa.gov/docs/v3",
+      "discovery_script": null,
+      "fetched_at": "2026-11-24T05:04:09.695Z",
+      "snapshot_mode": "retrieved_public_data",
+      "raw_file": "eonet.json",
+      "response_sha256": "12120ad325218b8cc0bdb61c3574a81df65c50daf5050092421ee93599f4cd5f",
+      "response_bytes": 145,
+      "data": {
+        "kind": "curated_regional_wildfire_context",
+        "bbox": [
+          111.5,
+          21.5,
+          116.5,
+          24.5
+        ],
+        "lookback_days": 30,
+        "status_filter": "open",
+        "events": [],
+        "interpretation": "NASA EONET curated regional natural-event context. Empty results do not establish that there are no fires; this is not an indoor fire detection or Shenzhen 119 incident feed."
+      }
+    }
+  ],
+  "limitations": [
+    "Published website data files, not a guaranteed API contract",
+    "No live 119 dispatch integration",
+    "No station observation establishes conditions at a mask, apartment or building",
+    "Current source state needs timestamp freshness checks; a downloaded snapshot is not a live connection",
+    "Zero EONET events does not mean zero fires"
+  ]
+}

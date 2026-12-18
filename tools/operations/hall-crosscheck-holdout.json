@@ -1,0 +1,404 @@
+[
+  {
+    "id": "clear-hall-3",
+    "truthHall": 3,
+    "expected": "identified",
+    "primary": {
+      "x": 639,
+      "y": 1059,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 645,
+      "y": 1054,
+      "radius": 18,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "clear-hall-4",
+    "truthHall": 4,
+    "expected": "identified",
+    "primary": {
+      "x": 994,
+      "y": 1344,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 981,
+      "y": 1342,
+      "radius": 20,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "clear-hall-5",
+    "truthHall": 5,
+    "expected": "identified",
+    "primary": {
+      "x": 1554,
+      "y": 1265,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 1548,
+      "y": 1269,
+      "radius": 21,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "clear-hall-3-wider-primary",
+    "truthHall": 3,
+    "expected": "identified",
+    "primary": {
+      "x": 624,
+      "y": 1075,
+      "radius": 80,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 640,
+      "y": 1063,
+      "radius": 16,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "clear-hall-4-wider-witness",
+    "truthHall": 4,
+    "expected": "identified",
+    "primary": {
+      "x": 1006,
+      "y": 1329,
+      "radius": 15,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 994,
+      "y": 1343,
+      "radius": 73,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "clear-hall-5-offset-circles",
+    "truthHall": 5,
+    "expected": "identified",
+    "primary": {
+      "x": 1541,
+      "y": 1268,
+      "radius": 19,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 1562,
+      "y": 1262,
+      "radius": 19,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "shared-partition",
+    "truthHall": null,
+    "expected": "possible",
+    "primary": {
+      "x": 842,
+      "y": 1282,
+      "radius": 25,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 848,
+      "y": 1277,
+      "radius": 21,
+      "floor": "1F"
+    },
+    "expectedIds": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "partition-wide-radii",
+    "truthHall": null,
+    "expected": "possible",
+    "primary": {
+      "x": 832,
+      "y": 1287,
+      "radius": 42,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 854,
+      "y": 1273,
+      "radius": 37,
+      "floor": "1F"
+    },
+    "expectedIds": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "untraced-sheet-margin",
+    "truthHall": null,
+    "expected": "unknown",
+    "primary": {
+      "x": 2059,
+      "y": 332,
+      "radius": 8,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 2061,
+      "y": 331,
+      "radius": 8,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "mask-shift-355-hall-3",
+    "truthHall": 3,
+    "expected": "unknown",
+    "primary": {
+      "x": 994,
+      "y": 1059,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 644,
+      "y": 1051,
+      "radius": 20,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "mask-shift-minus-355-hall-4",
+    "truthHall": 4,
+    "expected": "unknown",
+    "primary": {
+      "x": 639,
+      "y": 1344,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 992,
+      "y": 1352,
+      "radius": 17,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "witness-shift-355-hall-3",
+    "truthHall": 3,
+    "expected": "unknown",
+    "primary": {
+      "x": 639,
+      "y": 1059,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 993,
+      "y": 1063,
+      "radius": 18,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "same-hall-disjoint-observations",
+    "truthHall": 4,
+    "expected": "unknown",
+    "primary": {
+      "x": 994,
+      "y": 1344,
+      "radius": 12,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 994,
+      "y": 1190,
+      "radius": 12,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "primary-missing",
+    "truthHall": 3,
+    "expected": "unknown",
+    "primary": null,
+    "witness": {
+      "x": 638,
+      "y": 1054,
+      "radius": 22,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "witness-missing",
+    "truthHall": 4,
+    "expected": "unknown",
+    "primary": {
+      "x": 994,
+      "y": 1344,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": null
+  },
+  {
+    "id": "both-missing",
+    "truthHall": null,
+    "expected": "unknown",
+    "primary": null,
+    "witness": null
+  },
+  {
+    "id": "primary-floor-missing",
+    "truthHall": 3,
+    "expected": "unknown",
+    "primary": {
+      "x": 639,
+      "y": 1059,
+      "radius": 24,
+      "floor": null
+    },
+    "witness": {
+      "x": 638,
+      "y": 1062,
+      "radius": 24,
+      "floor": "1F"
+    }
+  },
+  {
+    "id": "witness-floor-disagrees",
+    "truthHall": 4,
+    "expected": "unknown",
+    "primary": {
+      "x": 994,
+      "y": 1344,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 988,
+      "y": 1346,
+      "radius": 24,
+      "floor": "2F"
+    }
+  },
+  {
+    "id": "witness-stale",
+    "truthHall": 5,
+    "expected": "unknown",
+    "primary": {
+      "x": 1554,
+      "y": 1265,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 1558,
+      "y": 1264,
+      "radius": 24,
+      "floor": "1F",
+      "ageMs": 120000
+    }
+  },
+  {
+    "id": "witness-other-mask",
+    "truthHall": 3,
+    "expected": "unknown",
+    "primary": {
+      "x": 639,
+      "y": 1059,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 641,
+      "y": 1061,
+      "radius": 24,
+      "floor": "1F",
+      "mask": "SIM-DIFFERENT"
+    }
+  },
+  {
+    "id": "witness-wrong-plan-version",
+    "truthHall": 4,
+    "expected": "unknown",
+    "primary": {
+      "x": 994,
+      "y": 1344,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 995,
+      "y": 1341,
+      "radius": 24,
+      "floor": "1F",
+      "sheet": "different-plan-revision"
+    }
+  },
+  {
+    "id": "registration-check-failed",
+    "truthHall": 5,
+    "expected": "unknown",
+    "primary": {
+      "x": 1554,
+      "y": 1265,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 1559,
+      "y": 1260,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "registrationOk": false
+  },
+  {
+    "id": "both-plus-355-from-hall-3",
+    "truthHall": 3,
+    "expected": "unknown",
+    "primary": {
+      "x": 994,
+      "y": 1059,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 1000,
+      "y": 1054,
+      "radius": 18,
+      "floor": "1F"
+    },
+    "limitation": "Both observations share a hidden rightward offset. The physical truth in the simulated exercise remains Hall 3."
+  },
+  {
+    "id": "both-minus-355-from-hall-4",
+    "truthHall": 4,
+    "expected": "unknown",
+    "primary": {
+      "x": 639,
+      "y": 1344,
+      "radius": 24,
+      "floor": "1F"
+    },
+    "witness": {
+      "x": 627,
+      "y": 1342,
+      "radius": 20,
+      "floor": "1F"
+    },
+    "limitation": "Both observations share a hidden leftward offset. The physical truth in the simulated exercise remains Hall 4."
+  }
+]

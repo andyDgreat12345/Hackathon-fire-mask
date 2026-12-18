@@ -1,0 +1,11 @@
+{
+  "schema_version": "firemask-factory-json-map-v1",
+  "verified": false,
+  "reviewed_by": null,
+  "mapping_reference": null,
+  "device_id": "FACTORY-01",
+  "issuer_id": "factory-gateway",
+  "timestamp_path": null,
+  "firmware_path": null,
+  "channels": []
+}

@@ -1,0 +1,7 @@
+# Local project label; this is not a provisioned Supabase project reference.
+project_id = "firemask-pilot"
+
+[functions.firemask-device]
+# This device uses its own narrow HMAC credential, not a database/admin JWT.
+# The handler authenticates every report and status request before database use.
+verify_jwt = false

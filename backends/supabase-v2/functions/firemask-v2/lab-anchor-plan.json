@@ -1,0 +1,9 @@
+{
+  "version":"exercise-anchor-plan-v1","building_id":"tower-a","source_mode":"synthetic_fixture",
+  "scope":"Fictional local-metre anchor survey and checkpoint placement plan; no physical survey or radio authentication validated.",
+  "placement_source":"exercise-placement-surveyor-a","ranging_source":"exercise-ranging-service-a",
+  "max_age_ms":2000,"max_range_uncertainty_m":0.1,"anchor_uncertainty_m":0.01,"margin_m":0.01,
+  "placement_tolerance_m":1,"near_limit_m":2,
+  "anchors":{"A1":[0,0,0],"A2":[20,0,0],"A3":[0,20,0],"A4":[20,20,36],"A5":[10,10,36]},
+  "checkpoints":{"tower-a-cp-01":[6,8,0],"tower-a-cp-02":[6,8,4.3],"tower-a-cp-03":[6,8,7.4],"tower-a-cp-04":[6,8,10.5],"tower-a-cp-05":[6,8,13.6],"tower-a-cp-06":[6,8,16.7],"tower-a-cp-07":[6,8,19.8],"tower-a-cp-08":[6,8,22.9],"tower-a-cp-09":[6,8,26],"tower-a-cp-10":[6,8,29.1],"tower-a-cp-11":[6,8,32.2],"tower-a-cp-12":[6,8,35.3]}
+}

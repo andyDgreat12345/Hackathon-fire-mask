@@ -1,0 +1,28 @@
+.venue-page{margin:auto;max-width:1080px;padding:clamp(12px,3vw,36px);background:#f1f5f6;min-height:100vh}
+.venue-page>nav{margin:0 0 12px}.venue-page a,.venue-sim a{color:#175e74;text-decoration:underline}
+.venue-sim{color:#193440;background:white;border:1px solid #c7d6db;border-radius:10px;padding:clamp(12px,2vw,24px);font:16px/1.45 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-width:0}
+.venue-sim *{box-sizing:border-box}.venue-sim h2{font-size:clamp(20px,3vw,32px);letter-spacing:-.025em;margin:4px 0;font-weight:720;line-height:1.12}
+.venue-sim header p,.venue-result p{margin:3px 0}.venue-sim small{color:#32645c;font-size:.86rem;font-weight:650}
+.venue-toolbar,.venue-map-controls,.venue-legend,.venue-map-controls>div{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.venue-toolbar{margin:16px 0 12px}.venue-toolbar label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.venue-sim select,.venue-sim button{border:1px solid #a4bac1;border-radius:5px;padding:8px;background:#fff;color:#1d414e;font:inherit;max-width:100%}
+.venue-sim button{cursor:pointer}.venue-sim button[aria-pressed=true]{background:#204956;color:#fff}
+.venue-result{border-left:4px solid #207364;background:#e9f4ef;padding:10px 14px;margin-bottom:13px}
+.venue-result[data-state=possible]{background:#fff1d8;border-color:#ac6c11}.venue-result[data-state=unknown]{background:#f0f3f4;border-color:#647781}
+.venue-result strong{display:block;font-size:1.17rem}.venue-result .venue-last,.venue-hint,.venue-legend{font-size:.88rem}
+.venue-sim .venue-map-controls{justify-content:space-between;margin:8px 0}.venue-map-controls label{display:flex;align-items:center;gap:6px}
+.venue-sim .venue-map-controls input{width:auto;height:auto;min-height:0}.venue-map-controls>div{gap:4px}
+.venue-drawing{width:100%;height:clamp(240px,40vh,410px);display:block;cursor:crosshair;touch-action:manipulation;background:#e8eef0;border:1px solid #adbdc4;border-radius:6px}
+.venue-legend{margin:9px 0}.venue-legend span{display:flex;align-items:center;gap:6px}.venue-legend i{display:inline-block;width:13px;height:10px}
+.v-fix{background:#af2918;border-radius:50%}.v-hall{background:#ffbd54;border:1px solid #a74e00}.v-foot{border-top:2px dashed #316479}
+.venue-sim details{border-top:1px solid #cfdbde;padding-top:10px}.venue-sim summary{cursor:pointer;font-weight:650}.venue-sim .venue-hint{margin:8px 0 14px}
+@media(max-width:560px){.venue-sim{padding:12px}.venue-toolbar{gap:6px}.venue-map-controls{gap:6px}.venue-drawing{height:245px}}
+.venue-sim details+details{margin-top:10px}.venue-sim table{font-size:.9rem;width:100%;border-collapse:collapse}.venue-sim th,.venue-sim td{padding:6px;text-align:left;border-bottom:1px solid #cad8db}
+.venue-map-frame{position:relative}.venue-map-status{position:absolute;z-index:1;inset:8px auto auto 8px;display:flex;align-items:center;gap:7px;max-width:calc(100% - 16px);padding:4px 8px;background:#fff;color:#155445;border:1px solid currentColor;border-radius:5px;pointer-events:none;font-size:.875rem}
+.venue-map-status b{color:#a0351b}.venue-map-status[data-state=unknown],.venue-map-status[data-state=possible]{color:#794808;background:#fff4dc}
+.venue-result[data-state=unknown]{background:#fff4dc;border-color:#a26311}.venue-result .venue-before{font-size:.9rem;margin-top:5px}
+.venue-marker.primary{fill:#ac341f}.venue-marker.primary .venue-radius{fill:#c84a291c;stroke:#a53d23}
+.venue-marker.witness{fill:#155e93}.venue-marker.witness .venue-radius{fill:#267aaa19;stroke:#155e93;stroke-dasharray:7 4}
+.venue-legend i.v-witness{width:10px;height:10px;transform:rotate(45deg);background:#155e93}.venue-sim .venue-failure{border-left:3px solid #b95e25;padding:8px 12px;background:#fff4e4}
+.venue-sim caption{text-align:left;font-size:.9rem;margin:8px 0}.venue-sim td{font-variant-numeric:tabular-nums}.venue-sim .venue-legend{margin-bottom:15px}
+.venue-pin-label{font-weight:700}

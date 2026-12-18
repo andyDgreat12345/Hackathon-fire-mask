@@ -1,0 +1,1 @@
+ALTER TABLE `fm_ops_incidents` ADD `context` text;

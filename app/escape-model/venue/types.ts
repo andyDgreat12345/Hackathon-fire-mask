@@ -1,0 +1,57 @@
+export type Point=[number,number];
+export type Point3=[number,number,number];
+export type WalkCursor={edgeId:string;progress:number;direction?:-1|0|1;roomId?:string};
+export type WalkState={fix:Fix|null;cursor?:WalkCursor;trail:Point3[];distance:number;gate:number|null;reroutes:number;heading?:number};
+export type MaskHeading={degrees:number;accuracy:number;observedAt:number;planNorth?:number};
+export type VoiceCue={
+ kind:'room'|'room-hold'|'hold'|'pending'|'arrived'|'location'|'heading'|'straight'|'turn'|'stairs';
+ key:string;text:string;meters?:number;facing?:number;targetBearing?:number;turnDegrees?:number;
+ turn?:'straight'|'left'|'right'|'around';section?:'hallway'|'exit'|'outdoor';landing?:string;stairDirection?:'up'|'down';gate?:number;
+};
+export type Bounds=[number,number,number,number];
+export type Zone={id:string;label:string;floor:string;polygon:Point[];center:Point;displayOnly?:boolean;simulatedDoor?:boolean;kind?:string;approach?:Point[]};
+export type Floor={id:string;label:string;z:number;band?:[number,number];image?:string;imageBounds?:Bounds;footprint?:Bounds;note:string;referenceOnly?:boolean;exercise?:boolean};
+export type Surface={floor:string;polygon:Point[];kind:string};
+export type Gate={id:number;label:string;point:Point;routeEvidence:boolean};
+export type Stair={id:string;label:string;landings:Record<string,Point>;referenceOnly?:boolean};
+export type Flight={id:string;stair:string;from:string;to:string;mode:'stairs';shape?:'spiral'};
+export type Leg={floor:string;points:Point[];down?:string;instruction?:string};
+export type Route={id:string;zone:string;gate:number;door:string;legs:Leg[];provisional?:boolean;stair?:string};
+export type CheckedRoute=Route&{state:'eligible'|'closed'|'danger'|'unmapped';length:number;blockedOn?:string|null;audioId?:string|null;edgeIds?:string[];landing?:{floor:string;stair:string;retreat:boolean};blocker?:string|null;explanation?:string;outside?:Outdoor|null};
+export type MapDevice={id:string;floor:string;point:Point;sos:boolean;selected:boolean;color?:string;elevation?:number};
+export type MaskPath={id:string;route:CheckedRoute;color:string};
+export type Outdoor={gate:number;point:Point;name:string};
+export type VenueData={outside?:Outdoor[];id?:string;title?:string;subtitle?:string;region?:string;start?:string;unitMeters?:number;reviewLinks?:Connection[];floors:Floor[];zones:Zone[];surfaces:Surface[];gates:Gate[];stairs:Stair[];flights:Flight[];routes:Route[];source:string;personnel:string;geometryBounds:Bounds};
+type PlanArea={floor:string;point:Point;radius:number};
+export type Fire=PlanArea&{startedAt?:number;spreadStopsAt?:number;label?:string;source?:'alarm'};
+export type Fix={x:number;y:number;radius:number;height:number;heightError:number};
+export type Location={state:'identified'|'unresolved';reason?:string;zone?:string;label?:string;floor?:string;point?:Point;at?:Point3;cursor?:WalkCursor;radius?:number;floors:string[];zones:string[]};
+export type AlarmEvent={address:string;atSecond:number;state:'alarm'|'trouble'};
+export type AlarmRoom={id:string;label:string;floor:string;point:Point};
+export type VenueAlarm={
+ state:'monitoring'|'investigating'|'conflict'|'located';
+ observations:(AlarmEvent&{kind:'smoke'|'heat'|null;floor:string|null;room:string|null})[];
+ origin:(AlarmRoom&{decidedAt:number})|null;
+ candidates:AlarmRoom[];
+};
+export type AirProfile='background'|'elevated'|'warming';
+export type AirReading={id:string;floor:string;point:Point;tvoc:number;baselineTvoc:number;eco2:number;atSecond?:number;status:'ready'|'warming'};
+export type AirObservation=AirReading&{state:'background'|'elevated'|'warming'|'possible-smoke'|'unlinked'};
+export type AirAnalysis={observations:AirObservation[];regions:(PlanArea&{id:string;kind:'smoke'})[]};
+export type SmokeSource='forecast'|'mask';
+export type SmokeMap={
+ cells:(PlanArea&{id:string;source:SmokeSource})[];
+ rooms:{id:string;floor:string;polygon:Point[];source:SmokeSource}[];
+ flights:{id:string;from:string;to:string;fraction:number;source:SmokeSource}[];
+};
+export type FloorPoint={floor:string;point:Point;simulated?:boolean};
+export type Guidance={phase:'room'|'room-blocked';prompt:string;door?:FloorPoint;handoff?:FloorPoint;roomWalk?:{gate:number}};
+export type Angle='orbit'|'side'|'top';
+
+export type Connection={id:string;kind:'door'|'stairs'|'corridor'|'exit'|'outdoor';label:string;floors:[string,string];points:Point[];flight?:string;gate?:number;
+ from:string;to:string;source:string;document:string;revision:string;confidence:'drawing'|'exercise';basis:string;both?:boolean};
+export type ReviewStatus='pending'|'reviewed'|'correction';
+export type ConnectionEdit={label:string;sheet:string;revision:string;note:string;status:ReviewStatus};
+export type ConnectionEdits=Record<string,ConnectionEdit>;
+export type ConnectionBlock={id:string;state:CheckedRoute['state'];reason:string;floor:string};
+export type ReviewMarker={edge:Connection;label:string;blocked?:ConnectionBlock;selected:boolean};

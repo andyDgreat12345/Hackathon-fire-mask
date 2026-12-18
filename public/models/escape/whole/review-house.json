@@ -1,0 +1,1081 @@
+{
+  "id": "ifc-house",
+  "title": "IFC sample house",
+  "subtitle": "KIT · AC20-FZK-Haus",
+  "region": "KIT sample model",
+  "start": "room-76214",
+  "floors": [
+    {
+      "id": "1F",
+      "label": "Ground floor",
+      "z": 0,
+      "band": [
+        -0.65,
+        0.65
+      ],
+      "footprint": [
+        1080,
+        730,
+        3020,
+        2360
+      ],
+      "note": "Room outlines and openings from the KIT IFC model. Walking lines are exercise geometry."
+    },
+    {
+      "id": "2F",
+      "label": "Top floor",
+      "z": 2.7,
+      "band": [
+        2.0500000000000003,
+        3.35
+      ],
+      "footprint": [
+        1080,
+        730,
+        3020,
+        2360
+      ],
+      "note": "Room outlines and openings from the KIT IFC model. Walking lines are exercise geometry."
+    }
+  ],
+  "zones": [
+    {
+      "id": "room-20909",
+      "label": "Bedroom",
+      "center": [
+        2657,
+        1225
+      ],
+      "polygon": [
+        [
+          2322,
+          775
+        ],
+        [
+          2322,
+          1674
+        ],
+        [
+          2991,
+          1674
+        ],
+        [
+          2991,
+          775
+        ]
+      ],
+      "floor": "1F",
+      "approach": [
+        [
+          2291,
+          1550
+        ]
+      ]
+    },
+    {
+      "id": "room-21283",
+      "label": "Bathroom",
+      "center": [
+        2005,
+        1081
+      ],
+      "polygon": [
+        [
+          1727,
+          775
+        ],
+        [
+          1727,
+          1387
+        ],
+        [
+          2283,
+          1387
+        ],
+        [
+          2283,
+          775
+        ]
+      ],
+      "floor": "1F",
+      "approach": [
+        [
+          1994,
+          1418
+        ]
+      ]
+    },
+    {
+      "id": "room-21640",
+      "label": "Study",
+      "center": [
+        1399,
+        1081
+      ],
+      "polygon": [
+        [
+          1110,
+          775
+        ],
+        [
+          1110,
+          1387
+        ],
+        [
+          1687,
+          1387
+        ],
+        [
+          1687,
+          775
+        ]
+      ],
+      "floor": "1F",
+      "approach": [
+        [
+          1398,
+          1418
+        ]
+      ]
+    },
+    {
+      "id": "room-33774",
+      "label": "Living room",
+      "center": [
+        2413,
+        2020
+      ],
+      "polygon": [
+        [
+          2991,
+          2326
+        ],
+        [
+          2991,
+          1713
+        ],
+        [
+          2283,
+          1713
+        ],
+        [
+          1835,
+          1713
+        ],
+        [
+          1835,
+          2326
+        ]
+      ],
+      "floor": "1F",
+      "approach": [
+        [
+          2050,
+          2338
+        ],
+        [
+          2034,
+          1713
+        ],
+        [
+          1835,
+          2012
+        ]
+      ]
+    },
+    {
+      "id": "room-34191",
+      "label": "Entry corridor",
+      "center": [
+        1697,
+        1570
+      ],
+      "polygon": [
+        [
+          1110,
+          1674
+        ],
+        [
+          1687,
+          1674
+        ],
+        [
+          1687,
+          1713
+        ],
+        [
+          1835,
+          1713
+        ],
+        [
+          2283,
+          1713
+        ],
+        [
+          2283,
+          1426
+        ],
+        [
+          1110,
+          1426
+        ]
+      ],
+      "floor": "1F",
+      "approach": [
+        [
+          2291,
+          1550
+        ],
+        [
+          1994,
+          1418
+        ],
+        [
+          1398,
+          1418
+        ],
+        [
+          1102,
+          1550
+        ],
+        [
+          2034,
+          1713
+        ],
+        [
+          1753,
+          1713
+        ]
+      ]
+    },
+    {
+      "id": "room-34763",
+      "label": "Kitchen",
+      "center": [
+        1473,
+        2020
+      ],
+      "polygon": [
+        [
+          1110,
+          1713
+        ],
+        [
+          1110,
+          2326
+        ],
+        [
+          1835,
+          2326
+        ],
+        [
+          1835,
+          1713
+        ],
+        [
+          1687,
+          1713
+        ]
+      ],
+      "floor": "1F",
+      "approach": [
+        [
+          1835,
+          2012
+        ],
+        [
+          1753,
+          1713
+        ]
+      ]
+    },
+    {
+      "id": "room-76214",
+      "label": "Upper gallery",
+      "center": [
+        2051,
+        1551
+      ],
+      "polygon": [
+        [
+          2991,
+          775
+        ],
+        [
+          1110,
+          775
+        ],
+        [
+          1110,
+          2326
+        ],
+        [
+          2991,
+          2326
+        ]
+      ],
+      "floor": "2F",
+      "approach": []
+    }
+  ],
+  "stairs": [
+    {
+      "id": "stairs-14502",
+      "label": "Spiral stairs",
+      "landings": {
+        "2F": [
+          2300,
+          1864
+        ],
+        "1F": [
+          2300,
+          1864
+        ]
+      }
+    }
+  ],
+  "flights": [
+    {
+      "id": "stairs-14502-2F",
+      "stair": "stairs-14502",
+      "from": "2F",
+      "to": "1F",
+      "mode": "stairs",
+      "shape": "spiral"
+    }
+  ],
+  "gates": [
+    {
+      "id": 1,
+      "label": "Front door",
+      "point": [
+        1102,
+        1550
+      ],
+      "routeEvidence": true
+    },
+    {
+      "id": 2,
+      "label": "Terrace door",
+      "point": [
+        2050,
+        2338
+      ],
+      "routeEvidence": true
+    }
+  ],
+  "reviewLinks": [
+    {
+      "id": "door-17468-approach-a",
+      "kind": "corridor",
+      "label": "Bedroom approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          2657,
+          1225
+        ],
+        [
+          2339,
+          1508
+        ]
+      ],
+      "from": "Bedroom",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "door-17468-approach-b",
+      "kind": "corridor",
+      "label": "Entry corridor approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1697,
+          1570
+        ],
+        [
+          2214,
+          1553
+        ]
+      ],
+      "from": "Entry corridor",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "door-17468",
+      "kind": "door",
+      "label": "Innentuer-1",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          2339,
+          1508
+        ],
+        [
+          2291,
+          1550
+        ],
+        [
+          2214,
+          1553
+        ]
+      ],
+      "from": "Bedroom",
+      "to": "Entry corridor",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "drawing",
+      "basis": "Paired IFC door space boundaries"
+    },
+    {
+      "id": "door-19199-approach-a",
+      "kind": "corridor",
+      "label": "Bathroom approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          2005,
+          1081
+        ],
+        [
+          1995,
+          1374
+        ]
+      ],
+      "from": "Bathroom",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "door-19199-approach-b",
+      "kind": "corridor",
+      "label": "Entry corridor approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1697,
+          1570
+        ],
+        [
+          1955,
+          1438
+        ]
+      ],
+      "from": "Entry corridor",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "door-19199",
+      "kind": "door",
+      "label": "Innentuer-2",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1995,
+          1374
+        ],
+        [
+          1994,
+          1418
+        ],
+        [
+          1955,
+          1438
+        ]
+      ],
+      "from": "Bathroom",
+      "to": "Entry corridor",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "drawing",
+      "basis": "Paired IFC door space boundaries"
+    },
+    {
+      "id": "door-19504-approach-a",
+      "kind": "corridor",
+      "label": "Study approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1399,
+          1081
+        ],
+        [
+          1398,
+          1374
+        ]
+      ],
+      "from": "Study",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "door-19504-approach-b",
+      "kind": "corridor",
+      "label": "Entry corridor approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1697,
+          1570
+        ],
+        [
+          1437,
+          1438
+        ]
+      ],
+      "from": "Entry corridor",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "door-19504",
+      "kind": "door",
+      "label": "Innentuer-3",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1398,
+          1374
+        ],
+        [
+          1398,
+          1418
+        ],
+        [
+          1437,
+          1438
+        ]
+      ],
+      "from": "Study",
+      "to": "Entry corridor",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "drawing",
+      "basis": "Paired IFC door space boundaries"
+    },
+    {
+      "id": "door-27013-approach-a",
+      "kind": "corridor",
+      "label": "Entry corridor approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1697,
+          1570
+        ],
+        [
+          1179,
+          1553
+        ]
+      ],
+      "from": "Entry corridor",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "door-27013",
+      "kind": "exit",
+      "label": "Front door",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1179,
+          1553
+        ],
+        [
+          1102,
+          1550
+        ]
+      ],
+      "from": "Entry corridor",
+      "to": "Outside",
+      "gate": 1,
+      "both": false,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "drawing",
+      "basis": "Exterior IFC door selected as an exercise exit"
+    },
+    {
+      "id": "door-31079-approach-a",
+      "kind": "corridor",
+      "label": "Living room approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          2413,
+          2020
+        ],
+        [
+          2097,
+          2297
+        ]
+      ],
+      "from": "Living room",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "door-31079",
+      "kind": "exit",
+      "label": "Terrace door",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          2097,
+          2297
+        ],
+        [
+          2050,
+          2338
+        ]
+      ],
+      "from": "Living room",
+      "to": "Outside",
+      "gate": 2,
+      "both": false,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "drawing",
+      "basis": "Exterior IFC door selected as an exercise exit"
+    },
+    {
+      "id": "stairs-14502-lower",
+      "kind": "corridor",
+      "label": "Living room approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          2413,
+          2020
+        ],
+        [
+          2300,
+          1864
+        ]
+      ],
+      "from": "Living room",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "stairs-14502-upper",
+      "kind": "corridor",
+      "label": "Upper gallery approach",
+      "floors": [
+        "2F",
+        "2F"
+      ],
+      "points": [
+        [
+          2051,
+          1551
+        ],
+        [
+          2300,
+          1864
+        ]
+      ],
+      "from": "Upper gallery",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "stairs-14502-2F",
+      "flight": "stairs-14502-2F",
+      "kind": "stairs",
+      "label": "Spiral stairs",
+      "floors": [
+        "2F",
+        "1F"
+      ],
+      "points": [
+        [
+          2300,
+          1864
+        ],
+        [
+          2300,
+          1864
+        ]
+      ],
+      "from": "Upper gallery",
+      "to": "Living room",
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "IFC stair mesh with manually matched exercise landings"
+    },
+    {
+      "id": "opening-77324-approach-a",
+      "kind": "corridor",
+      "label": "Living room approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          2413,
+          2020
+        ],
+        [
+          2083,
+          1753
+        ]
+      ],
+      "from": "Living room",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "opening-77324-approach-b",
+      "kind": "corridor",
+      "label": "Entry corridor approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1697,
+          1570
+        ],
+        [
+          1990,
+          1694
+        ]
+      ],
+      "from": "Entry corridor",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "opening-77324",
+      "kind": "door",
+      "label": "Living room / Entry corridor",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          2083,
+          1753
+        ],
+        [
+          2034,
+          1713
+        ],
+        [
+          1990,
+          1694
+        ]
+      ],
+      "from": "Living room",
+      "to": "Entry corridor",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "drawing",
+      "basis": "Paired virtual IFC boundary with reviewed display position"
+    },
+    {
+      "id": "opening-77395-approach-a",
+      "kind": "corridor",
+      "label": "Living room approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          2413,
+          2020
+        ],
+        [
+          1910,
+          2013
+        ]
+      ],
+      "from": "Living room",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "opening-77395-approach-b",
+      "kind": "corridor",
+      "label": "Kitchen approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1473,
+          2020
+        ],
+        [
+          1788,
+          2013
+        ]
+      ],
+      "from": "Kitchen",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "opening-77395",
+      "kind": "door",
+      "label": "Living room / Kitchen",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1910,
+          2013
+        ],
+        [
+          1835,
+          2012
+        ],
+        [
+          1788,
+          2013
+        ]
+      ],
+      "from": "Living room",
+      "to": "Kitchen",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "drawing",
+      "basis": "Paired virtual IFC boundary with reviewed display position"
+    },
+    {
+      "id": "opening-77636-approach-a",
+      "kind": "corridor",
+      "label": "Entry corridor approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1697,
+          1570
+        ],
+        [
+          1746,
+          1694
+        ]
+      ],
+      "from": "Entry corridor",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "opening-77636-approach-b",
+      "kind": "corridor",
+      "label": "Kitchen approach",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1473,
+          2020
+        ],
+        [
+          1717,
+          1753
+        ]
+      ],
+      "from": "Kitchen",
+      "to": "Opening or landing",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "exercise",
+      "basis": "A walking centerline added inside the room model."
+    },
+    {
+      "id": "opening-77636",
+      "kind": "door",
+      "label": "Entry corridor / Kitchen",
+      "floors": [
+        "1F",
+        "1F"
+      ],
+      "points": [
+        [
+          1746,
+          1694
+        ],
+        [
+          1753,
+          1713
+        ],
+        [
+          1717,
+          1753
+        ]
+      ],
+      "from": "Entry corridor",
+      "to": "Kitchen",
+      "both": true,
+      "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+      "document": "KIT AC20-FZK-Haus IFC",
+      "revision": "IFC checksum 70cc8ff245fc",
+      "confidence": "drawing",
+      "basis": "Paired virtual IFC boundary with reviewed display position"
+    }
+  ],
+  "surfaces": [],
+  "routes": [],
+  "unitMeters": 0.006060606060606061,
+  "geometryBounds": [
+    830,
+    610,
+    3270,
+    2490
+  ],
+  "source": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc",
+  "personnel": "https://www.ifcwiki.org/images/e/e3/AC20-FZK-Haus.ifc"
+}

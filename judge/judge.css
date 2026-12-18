@@ -1,0 +1,6 @@
+html,body,#root{margin:0;min-height:100%;background:#0a1721;color:#e8f4f8;font-family:Inter,system-ui,sans-serif}
+button,input,select{font:inherit}
+.rw-header nav a[aria-current="page"]{border-bottom:2px solid #97e9ca;color:#97e9ca}
+.rw-header nav a{white-space:nowrap}
+.rw-header nav{flex-wrap:wrap}
+.rw-footer strong{color:#fed69a}

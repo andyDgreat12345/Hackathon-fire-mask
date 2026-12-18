@@ -1,0 +1,26 @@
+{
+  "captured_at": "2026-11-14T14:56:46.385Z",
+  "upload": {
+    "n": 13,
+    "p50_ms": 1471,
+    "p95_ms": 7137,
+    "max_ms": 7137
+  },
+  "history": {
+    "n": 13,
+    "p50_ms": 1566,
+    "p95_ms": 2097,
+    "max_ms": 2097
+  },
+  "snapshot": {
+    "n": 13,
+    "p50_ms": 1224,
+    "p95_ms": 2033,
+    "max_ms": 2033
+  },
+  "duplicate_sos_scenarios": [
+    "clear",
+    "dropout",
+    "ambiguous"
+  ]
+}

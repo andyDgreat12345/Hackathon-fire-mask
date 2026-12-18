@@ -1,82 +1,43 @@
-# Firemask Refinement System (Fire Guardians)
+# Firemask / SafeSix — Conrad Challenge cloud platform
 
-> **Innovative technology, priceless lives saved.**
+**Competition dashboard:** [Open Firemask](https://andydgreat12345.github.io/Hackathon-fire-mask/conrad/)
 
-This hackathon project upgrades our rapid-deployment fire escape mask with smarter sensing, faster alerts, and connected rescue coordination. Our system integrates AI flame recognition, IoT networking, and a 6-second donning workflow to maximize survival rates in residential fires.
+**Product overview:** [Fire Guardians](https://andydgreat12345.github.io/Hackathon-fire-mask/)
 
----
+Source baseline: hosted Site version 76 (commit 8be2b06d2845c4a23b372fd15071ffa0b66761ce), with the competition frontend and read-only API added.
 
-## 🚀 Project Highlights
+The judges' dashboard uses the Futian district model and the Convention & Exhibition Center's detailed model. Five independently identified synthetic masks report position, height, air composition, SOS and heading. The cloud calculates location confidence, smoke regions, building evacuation state, per-mask route choices and compass-relative voice guidance. The NIST replay panel uses measured experimental datasets and reports both detections and false advisories.
 
-- **Early Warning:** Air-composition sensing to detect fire probability before visible flames appear.
-- **AI Verification:** Real-time flame recognition using **HuskyLens (二哈2)** for high-confidence risk validation.
-- **IoT Ecosystem:** Networked alarms synchronized across devices, mobile apps, and rescue centers via **Mind+** and **SIoT**.
-- **Rapid Response:** Optimized 6-second donning workflow for immediate protection.
-- **Smart Navigation:** Integrated lighting and laser pathfinding for safe evacuation.
+## Demonstration
 
----
+- Competition scenario: a repeating three-minute scenario based on 18 saved PostgreSQL frames, with five simulated device readings, paired smoke/heat detector events, individual guidance and a modeled all-clear. The dashboard labels the readings as synthetic. If the Supabase feed becomes unavailable, the competition page shows “Offline replay” and runs the same stored scenario locally while retrying the connection.
+- Console feed: displays the existing five-mask operator-console stream with its original timestamps and incident latch. It is read-only. An offline sender produces a dated historical view with current guidance paused.
+- Click Convention Center on the district map and open its building detail view. Switch floors, inspect the routes, select any mask and play the current voice instruction.
+- Open NIST tests to compare controlled fires, cooking and steam. The probability model is experimental; field calibration and building-route validation remain outstanding.
 
-## ⏱️ Demo Flow (Target Timeline)
+## Deployment architecture
 
-| Time | Milestone |
-| :--- | :--- |
-| **0s** | Air analysis + AI camera detect risk; auto-alarm sync triggered. |
-| **6s** | Mask donned; breathing protection active. |
-| **10s** | Escape route located; network communications established. |
-| **20s** | Lighting + laser pathfinding activated. |
-| **27s** | **Safe exit reached.** |
+GitHub Pages serves the bundled frontend. Supabase/PostgreSQL stores the synthetic frames and the existing venue telemetry. A public, read-only Supabase Edge Function at
+`https://rwjegnjgjmbrbczzcirj.supabase.co/functions/v1/firemask-conrad-demo?mode=demo`
+reads server-side using the configured service credential, projects only the five synthetic devices and runs the same location, alarm, smoke, routing and voice logic as the private operator application. The `mode=live` variant reads the existing console stream. It never accepts writes. Anonymous callers cannot directly execute its new database RPC.
 
----
+No production access tokens, passwords, operator user records or private database exports are included. The operator application, firmware, public building context, models, algorithms, migrations and tests are in this source snapshot. Authenticated management, uploads, and device ingestion stay on the separate operator deployment. The operator must supply their own hosting identity and production secrets for a fresh deployment. The checked-in .openai/hosting.json uses a placeholder for local builds.
 
-## 📂 Repository Structure
+## Reproduce
 
-We follow a professional open-source structure to organize our hardware, software, and documentation:
+Node 24 is the tested runtime.
 
-- **[`website/`](./website/)**: Source code for the [GitHub Pages](https://andyDgreat12345.github.io/Hackathon-fire-mask/) landing page.
-- **[`docs/`](./docs/)**: Project documentation, including:
-  - [`roadshow/`](./docs/roadshow/): Pitch deck (PPTX), posters, and PDFs.
-  - [`figures/`](./docs/figures/): High-resolution images and graphs exported from the pitch.
-- **[`hardware/`](./hardware/)**: Hardware design files, including:
-  - [`esp32/`](./hardware/esp32/): ESP32 module assets (STL, images, and licenses).
-  - [`sensors/`](./hardware/sensors/): Air and flame sensor specifications.
-  - [`bom/`](./hardware/bom/): Bill of Materials and cost analysis.
-  - [`schematics/`](./hardware/schematics/): Wiring diagrams and circuit designs.
-- **[`software/`](./software/)**: Source code and logic:
-  - [`esp32-firmware/`](./software/esp32-firmware/): C++/Arduino code for the mask terminal.
-  - [`backend-mind-v1/`](./software/backend-mind-v1/): IoT data exchange and monitoring logic.
-  - [`app-inventor/`](./software/app-inventor/): MIT App Inventor source for the mobile UI.
-- **[`models/`](./models/)**: 3D design files:
-  - [`mask/`](./models/mask/): Mask CAD files (STEP, STL).
-  - [`renders/`](./models/renders/): High-quality 3D renders of the final product.
-- **[`data/`](./data/)**: Sample sensor logs, demo datasets, and testing outputs.
-- **[`media/`](./media/)**: Marketing assets, photos, videos, and [App UI screenshots](./media/app-ui/).
-- **[`docs/figures/system_architecture.jpg`](./docs/figures/system_architecture.jpg)**: The complete "Hercules" system architecture diagram.
+```sh
+npm run install:ci
+npm run test:operations
+npm run build:judge
+npm run build:judge-api
+```
 
----
+The static build is emitted in `judge-dist` and uses the deployed GitHub Pages base path. For a different repository, change the base in `judge/vite.config.mjs`. The original server and setup are described in [the hardware pilot notes](PILOT.md) and [the internal server guide](tools/internal-server/README.md).
 
-## 🛠️ Getting Started
+The competition database migration is [20261218000000_conrad_demo.sql](backends/supabase-v2/hosted-migrations/20261218000000_conrad_demo.sql); the edge implementation is [index.ts](backends/supabase-v2/functions/firemask-conrad-demo/index.ts). Deploy the bundled output as the `firemask-conrad-demo` Edge Function with `index.mjs` as its entry point. This public read endpoint accepts only GET and OPTIONS and derives its database credentials from the Supabase runtime. Configure an actual Supabase project and apply the existing migration history before the new migration. Set the frontend endpoint in `judge/main.tsx` to that project's function.
 
-### Web Preview
-The project landing page is hosted via GitHub Pages. To view it:
-1. Go to **Settings** > **Pages**.
-2. Set the source to **Deploy from a branch**.
-3. Select the `main` branch and the `/website` folder (or root if configured).
-4. Visit the generated URL.
+Context sources and license information are stored with the maps. OpenStreetMap contributor attribution is retained, and published/reconstructed building-plan evidence is identified in the interface. NIST replay results are laboratory evidence. Route geometry, simulated wearers and alarms are demonstration inputs and require field verification before emergency use.
 
-### 3D Models
-- **Mask CAD (STEP):** [`models/mask/00-00-01_asm.stp`](./models/mask/00-00-01_asm.stp)
-- **ESP32 STL:** [`hardware/esp32/ESP32_WeMos.stl`](./hardware/esp32/ESP32_WeMos.stl)
-
----
-
-## 👥 Team Fire Guardians
-
-- **Tianxiao Cao (David Cao)** — CEO (Project Planning & Operations)
-- **Tianyi Sun (Andy Sun)** — CTO (Core R&D & Technical Validation)
-- **Chenming Zhou** — CFO (Cost Accounting & Profit Model)
-
----
-
-## 📜 Credits & License
-- ESP32 STL model: "ESP32 + OLED" by PreinfalkG (Thingiverse), licensed under **CC BY-NC**.
-- All other original content © 2026 Team Fire Guardians.
+Historical physical-device verification records are omitted from this public package. The implementation and reproducible test inputs remain included.

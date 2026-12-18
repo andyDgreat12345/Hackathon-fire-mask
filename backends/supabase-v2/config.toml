@@ -1,0 +1,11 @@
+[functions.firemask-v2]
+verify_jwt = false
+# Custom HMAC is verified in the handler before any database read or mutation.
+
+[functions.firemask-venue-live]
+verify_jwt = false
+# Uses the same signed read credential as the private dashboard bridge.
+
+# Public read-only access to the five synthetic masks.
+[functions.firemask-conrad-demo]
+verify_jwt = false

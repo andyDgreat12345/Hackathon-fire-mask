@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import {mkdtempSync,readFileSync,readdirSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+import {build} from 'esbuild';
+import {Miniflare} from 'miniflare';
+const dir=mkdtempSync(path.join(tmpdir(),'firemask-d1-'));
+let mf,checks=0;
+try{
+ await build({entryPoints:['lib/ingest.ts','lib/dashboard-data.ts','lib/wire.ts'],bundle:true,platform:'node',format:'esm',outdir:path.join(dir,'code'),logLevel:'silent'});
+ const {handleIngest}=await import(pathToFileURL(path.join(dir,'code/ingest.js')));
+ const {loadDashboardData}=await import(pathToFileURL(path.join(dir,'code/dashboard-data.js')));
+ const {canonicalSigningString,signCanonical}=await import(pathToFileURL(path.join(dir,'code/wire.js')));
+ const options={modules:true,script:'export default {fetch(){return new Response("local D1 fixture")}}',d1Databases:{DB:'firemask-d1-fixture'},d1Persist:path.join(dir,'persist')};
+ mf=new Miniflare(options);let db=await mf.getD1Database('DB');
+ for(const file of readdirSync('drizzle').filter(n=>n.endsWith('.sql')).sort())for(const sql of readFileSync(path.join('drizzle',file),'utf8').split('--> statement-breakpoint'))if(sql.trim())await db.prepare(sql).run();
+ const now=Date.now(),secret='isolated-d1-test-secret';
+ const event=(stream,seq,source='synthetic_fixture',at=now)=>({device_id:'DEV-3DP-01',stream_id:stream,seq,event_id:`${stream}:${seq}`,source_mode:source,raw_sample:'00042',host_received_at:new Date(at).toISOString(),device_time_text:null});
+ const post=async(e,s=secret)=>handleIngest(db,await signCanonical(s,canonicalSigningString(e)),e,now,{deviceSecret:secret});
+ const ok=label=>{checks++;console.log(`PASS ${label}`);};
+ let r=await post(event('test',2),'wrong');assert.equal(r.status,401);assert.equal((await db.prepare('SELECT COUNT(*) AS n FROM devices').first()).n,0);ok('bad HMAC cannot create device or event');
+ const initial=event('test',2);r=await post(initial);assert.equal(r.status,202);assert.equal((await db.prepare('SELECT raw_sample FROM events').first()).raw_sample,'00042');ok('authenticated HMAC inserts actual D1 row');
+ assert.equal((await post(event('test',1))).status,422);assert.equal((await post(initial)).status,409);assert.equal((await db.prepare('SELECT COUNT(*) AS n FROM events').first()).n,1);ok('unused lower sequence rejected; exact duplicate does not insert');
+ const concurrent=await Promise.all([post(event('test',3)),post(event('test',3))]);assert.deepEqual(concurrent.map(x=>x.status).sort(),[202,409]);ok('same-sequence concurrent D1 admission accepts exactly once');
+ await Promise.all([post(event('race',20)),post(event('race',19))]);assert.equal((await db.prepare("SELECT last_seq FROM replay_checkpoints WHERE stream_id='race'").first()).last_seq,20);assert.equal((await post(event('race',18))).status,422);ok('concurrent ordering cannot roll checkpoint backward');
+ assert.equal((await post(event('test',4,'live_usb'))).status,422);assert.equal((await post({...initial,raw_sample:'43'})).status,422);ok('source binding and conflicting replay fail closed');
+ assert.equal((await post(event('future',1,'live_usb',now+6000))).status,422);assert.equal((await post({...event('time',1),device_time_text:'invented'})).status,422);assert.equal((await post({...event('raw',1),raw_sample:'65536'})).status,422);ok('future clocks, invented device timestamps and out-of-range wire rejected');
+ const badDb={batch:async()=>{throw new Error('outage');},prepare:()=>{throw new Error('outage');}};
+ assert.equal((await handleIngest(badDb,await signCanonical(secret,canonicalSigningString(event('outage',1))),event('outage',1),now,{deviceSecret:secret})).status,503);ok('database outage is retryable, never duplicate acknowledgement');
+ assert.equal((await post(event('backlog',1,'live_usb',now-180000))).status,202);let data=await loadDashboardData(db,now);assert.equal(data.live.status,'offline');
+ assert.equal((await post(event('fixture',1))).status,202);data=await loadDashboardData(db,now);assert.equal(data.live.status,'offline');ok('old backlog and fresh synthetic readings cannot make device live');
+ assert.equal((await post(event('live',1,'live_usb'))).status,202);data=await loadDashboardData(db,now);assert.equal(data.live.status,'live_recent');assert.ok(data.events.every(e=>e.serverReceivedAt));assert.equal(data.totals.accepted,(await db.prepare('SELECT COUNT(*) AS n FROM events').first()).n);ok('live USB requires both clocks; dashboard reads trusted receipt and actual row count');
+ const before=(await db.prepare('SELECT COUNT(*) AS n FROM events').first()).n;
+ await mf.dispose();mf=new Miniflare(options);db=await mf.getD1Database('DB');assert.equal((await post(initial)).status,409);assert.equal((await db.prepare('SELECT COUNT(*) AS n FROM events').first()).n,before);ok('D1 persists measurements and replay protection across worker restart');
+ console.log(`D1 checks: ${checks} passed, 0 failed`);
+}finally{if(mf)await mf.dispose();rmSync(dir,{recursive:true,force:true});}

@@ -1,0 +1,11 @@
+import {mkdirSync,writeFileSync,existsSync} from 'node:fs';
+import {resolve,dirname} from 'node:path';
+import {randomBytes} from 'node:crypto';
+import {createInterface} from 'node:readline/promises';
+import {passwordHash} from './auth.mjs';
+const file=resolve(process.argv[2]??'.firemask-server/admin.json');if(existsSync(file))throw Error('Admin config already exists; preserve it before deliberately replacing credentials');
+const rl=createInterface({input:process.stdin,output:process.stdout});const username=(await rl.question('Operator username: ')).trim();if(!/^[a-zA-Z0-9._-]{3,60}$/.test(username))throw Error('Use3–60 letters/numbers/dot/dash');rl.close();
+if(!process.stdin.isTTY)throw Error('Run setup in an interactive terminal');
+process.stdout.write('Password (at least12 characters; hidden): ');process.stdin.setRawMode(true);process.stdin.resume();process.stdin.setEncoding('utf8');
+const password=await new Promise(resolve=>{let s='';const read=chunk=>{for(const c of chunk){if(c==='\u0003')process.exit(130);if(c==='\r'||c==='\n'){process.stdin.off('data',read);process.stdin.setRawMode(false);process.stdin.pause();process.stdout.write('\n');resolve(s);return;}if(c==='\u007f')s=s.slice(0,-1);else s+=c;}};process.stdin.on('data',read);});
+const hash=passwordHash(password);mkdirSync(dirname(file),{recursive:true,mode:0o700});writeFileSync(file,JSON.stringify({username,email:'operator@firemask.internal',password_hash:hash,session_secret:randomBytes(32).toString('hex')},null,2)+'\n',{mode:0o600,flag:'wx'});console.log('Created private operator config at '+file+'; password is not stored.');

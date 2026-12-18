@@ -1,0 +1,242 @@
+[
+  {
+    "id": "osm-1343494466",
+    "name": "Xiangmi Park Science Library",
+    "name_zh": "香蜜公园科学图书馆",
+    "center": [
+      114.0155135,
+      22.5493389
+    ],
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            114.0152803,
+            22.5493569
+          ],
+          [
+            114.0154521,
+            22.5495475
+          ],
+          [
+            114.0157467,
+            22.549321
+          ],
+          [
+            114.0155748,
+            22.5491304
+          ],
+          [
+            114.0152803,
+            22.5493569
+          ]
+        ]
+      ]
+    },
+    "source": "osm",
+    "source_id": "1343494466",
+    "region": "CHN",
+    "height_m": null,
+    "reported_levels": null,
+    "evidence": [
+      {
+        "kind": "published_plan_footprint",
+        "reference": "https://www.openstreetmap.org/way/1343494466",
+        "basis": "The municipal park description places the Xiangmi library in the science library building. The named branch POI lies inside this outer mapped building. An overlapping smaller structure is tagged on layer 2 as the Nature Display Room.",
+        "sources": [
+          "https://cgj.sz.gov.cn/xsmh/gysz/twf/qsyq/content/post_10841328.html",
+          "https://www.szft.gov.cn/en/life/cultural/lbraries/content/post_9030946.html",
+          "https://www.archdaily.com/900300/xiangmi-park-science-library-mla-plus",
+          "https://www.openstreetmap.org/node/9929532424",
+          "https://www.openstreetmap.org/way/540340496"
+        ],
+        "interior_field_validated": false
+      }
+    ]
+  },
+  {
+    "id": "osm-1431519033",
+    "name": "Lianhuashan Park Exhibition Center",
+    "name_zh": "莲花山公园展示中心",
+    "center": [
+      114.054591,
+      22.5573029
+    ],
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            114.0543572,
+            22.5573138
+          ],
+          [
+            114.0546216,
+            22.5573678
+          ],
+          [
+            114.0546241,
+            22.5574488
+          ],
+          [
+            114.0546606,
+            22.5574482
+          ],
+          [
+            114.0546617,
+            22.5574825
+          ],
+          [
+            114.0547589,
+            22.5574831
+          ],
+          [
+            114.0547778,
+            22.5572365
+          ],
+          [
+            114.05468,
+            22.5572359
+          ],
+          [
+            114.0546871,
+            22.5571954
+          ],
+          [
+            114.0543528,
+            22.5571857
+          ],
+          [
+            114.0543572,
+            22.5573138
+          ]
+        ]
+      ]
+    },
+    "source": "osm",
+    "source_id": "1431519033",
+    "region": "CHN",
+    "height_m": null,
+    "reported_levels": null,
+    "evidence": [
+      {
+        "kind": "published_plan_footprint",
+        "reference": "https://www.openstreetmap.org/way/1431519033",
+        "basis": "The architect places the building east of Jingui Road and north of the summit plaza. Its north-up roof plan shows an oblique northern edge on the broad west roof, a stepped notch at the north wing and a narrow projection to the east. The OSM polygon reproduces those corners in sequence. The mapped roof area is about 886 m²; the architect reports 841.5 m² gross floor area, a different measure.",
+        "sources": [
+          "https://www.gooood.cn/shenzhen-lianhuashan-park-exhibition-center.htm",
+          "https://oss.gooood.cn/uploads/2021/03/019-shenzhen-lianhuashan-park-exhibition-center-960x950.jpg",
+          "https://www.openstreetmap.org/way/1282074029"
+        ],
+        "interior_field_validated": false
+      }
+    ]
+  },
+  {
+    "id": "osm-1343614310",
+    "name": "Xiangmi Park Chinese Wedding Hall",
+    "name_zh": "香蜜公园中式婚礼堂",
+    "center": [
+      114.01688,
+      22.5476149
+    ],
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            114.0168589,
+            22.5476885
+          ],
+          [
+            114.0169527,
+            22.5476508
+          ],
+          [
+            114.0169011,
+            22.5475412
+          ],
+          [
+            114.0168073,
+            22.5475789
+          ],
+          [
+            114.0168589,
+            22.5476885
+          ]
+        ]
+      ]
+    },
+    "source": "osm",
+    "source_id": "1343614310",
+    "region": "CHN",
+    "height_m": null,
+    "reported_levels": null,
+    "evidence": [
+      {
+        "kind": "published_plan_footprint",
+        "reference": "https://www.openstreetmap.org/way/1343614310",
+        "basis": "Separate, nearly square pavilion #6 on the published north-up ground-floor sheet. Body shape, southwest bearing and separation from the Western hall match. The OSM named point for the Chinese hall falls on a different part of the complex.",
+        "sources": [
+          "https://www.openstreetmap.org/node/9929532375",
+          "https://www.archiposition.com/items/20180525111621"
+        ],
+        "interior_field_validated": false
+      }
+    ]
+  },
+  {
+    "id": "osm-1343614311",
+    "name": "Xiangmi Park Western Wedding Hall",
+    "name_zh": "香蜜公园西式婚礼堂",
+    "center": [
+      114.0171334,
+      22.5477324
+    ],
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            114.0170447,
+            22.5476984
+          ],
+          [
+            114.0170424,
+            22.5477607
+          ],
+          [
+            114.0172221,
+            22.5477663
+          ],
+          [
+            114.0172244,
+            22.547704
+          ],
+          [
+            114.0170447,
+            22.5476984
+          ]
+        ]
+      ]
+    },
+    "source": "osm",
+    "source_id": "1343614311",
+    "region": "CHN",
+    "height_m": null,
+    "reported_levels": null,
+    "evidence": [
+      {
+        "kind": "published_plan_footprint",
+        "reference": "https://www.openstreetmap.org/way/1343614311",
+        "basis": "The named Western Wedding Ceremony Hall OSM point falls inside this narrow east-west footprint, which matches #5 on the architect’s ground-floor sheet.",
+        "sources": [
+          "https://www.openstreetmap.org/node/9929779166",
+          "https://www.archiposition.com/items/20180525111621"
+        ],
+        "interior_field_validated": false
+      }
+    ]
+  }
+]

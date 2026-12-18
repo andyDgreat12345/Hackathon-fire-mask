@@ -1,0 +1,80 @@
+.op-tabs{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 17px;border-bottom:1px solid #cbd9d0;padding:0 0 8px}
+.op-tabs button,.op-actions button,.op-panel button,.sz-map-tools button,.sz-floor-strip button{border:1px solid #ccd9d0;border-radius:7px;background:#fff;color:#284537;padding:7px 11px;font-size:12px;min-height:34px}
+.op-tabs button[aria-pressed=true],.op-kpis button[aria-pressed=true],.sz-map-tools button[aria-pressed=true],.sz-floor-strip button[aria-pressed=true]{background:#285c4c;color:white;border-color:#285c4c}
+.op-tabs button{font-weight:650}
+.sz-map-tools,.op-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sz-map-tools button,.op-actions button,.op-feed button{display:inline-flex;align-items:center;gap:5px}
+.sz-webgl,.sz-webgl canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sz-webgl canvas{cursor:grab;touch-action:none}
+.sz-webgl canvas:active{cursor:grabbing}
+.sz-twin-map{height:clamp(350px,46vw,580px);aspect-ratio:auto;background:#102129}
+.sz-map-hud{position:absolute;top:12px;left:12px;display:flex;flex-wrap:wrap;gap:6px;pointer-events:none;right:12px}
+.sz-map-hud span,.sz-map-loading{display:flex;align-items:center;gap:6px;background:#102129e8;padding:6px 9px;border-radius:6px;color:#e4f8ee;border:1px solid #629082;font-size:11px}
+.sz-map-loading{position:absolute;left:12px;top:49px}
+.sz-tower-controls{position:absolute;left:12px;bottom:12px;right:12px;display:flex;gap:7px;flex-wrap:wrap;pointer-events:none}
+.sz-tower-controls button,.sz-flat-tower{pointer-events:auto;border:1px solid #77a08d;background:#193933f5;color:#e6f7ef;border-radius:6px;padding:6px 8px;font-size:11px}
+.sz-tower-controls button[aria-pressed=true]{background:#d7f8e9;color:#17382c}
+.sz-flat-tower{position:absolute;transform:translate(-50%,12px);z-index:2}
+.sz-floor-strip{border-top:1px solid #cfdbd2;padding:12px 14px;display:grid;gap:7px;font-size:12px}
+.sz-floor-strip>div{display:flex;flex-wrap:wrap;gap:4px}
+.sz-floor-strip button{min-width:29px;min-height:28px;padding:3px 6px}
+.sz-floor-strip button[data-bound=true]:not([aria-pressed=true]){background:#d9f0e6;border-color:#80ab9a}
+.sz-floor-strip small{color:#47695b}
+.op-likely{color:#a44725;font-size:18px!important}
+.sz-card .op-guidance{border-left:2px solid #a66837;padding-left:8px;color:#5c3f31}
+.op-panel{border:1px solid #dce4dc;border-radius:10px;background:#fff;padding:19px;color:#263b32}
+.op-panel p{font-size:13px;color:#54655b;margin:6px 0 12px;line-height:1.5}
+.op-panel h2{font-size:18px;font-weight:700;margin:0}
+.op-panel a{font-size:12px;color:#28664e;text-decoration:underline}
+.op-panel .op-error{color:#a63321}
+.op-panel .op-field{display:grid;gap:5px;font-size:12px;margin-top:10px;max-width:100%}
+.op-panel input,.op-panel select{border:1px solid #c6d8cb;border-radius:6px;background:#fff;padding:7px;color:#284337;max-width:100%}
+.op-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0}
+.op-kpis button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:3px}
+.op-kpis strong{font-size:21px}
+.op-feed{display:flex;gap:11px;padding:13px 0;border-top:1px solid #dce4dc;margin-top:12px;align-items:flex-start}
+.op-feed>svg{flex:none;color:#31725b}
+.op-feed small{font-size:11px;color:#526b5d}
+.op-feed div{min-width:0}
+.op-feed ul{margin:.7rem 0;font-size:12px}
+.op-table{overflow-x:auto;margin:12px 0}
+.op-table table{border-collapse:collapse;width:100%;text-align:left;font-size:13px;white-space:nowrap}
+.op-table th,.op-table td{padding:7px 9px;border-bottom:1px solid #e5ece4}
+.op-incident-box{background:#f1f7f2;border:1px solid #d7e5db;border-radius:8px;padding:13px;margin-top:12px}
+.op-status{display:flex;justify-content:space-between;align-items:center;color:#234e3e}
+.op-status span{font-size:10px;color:#927139}
+.op-incident-box pre{white-space:pre-wrap;font:12px/1.6 system-ui;margin:10px 0}
+.op-incident-box .op-actions{margin-top:10px}
+@media(max-width:600px){.sz-twin-map{height:360px}.op-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.op-panel{padding:14px}.sz-map-tools{gap:4px}.sz-map-tools button{padding:5px 6px}.sz-card-head p{max-width:180px}}
+
+.ex-desk button[aria-pressed=true]{background:#285c4c;color:white;border-color:#285c4c}
+.ex-lanes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px 0}
+.ex-lanes article{background:#f2f7f3;border:1px solid #dce8df;border-radius:8px;padding:12px;min-width:0;overflow-wrap:anywhere}
+.ex-lanes article svg{color:#31725b}
+.ex-lanes h3{font-size:15px;font-weight:700;margin:4px 0}
+.ex-lanes small{color:#526b5d;font-size:11px}
+.ex-lanes dl{font-size:12px;margin:9px 0 0}
+.ex-lanes dt{color:#526b5d;margin-top:8px}
+.ex-lanes dd{margin:2px 0;color:#233f35}
+.ex-decision{padding:13px;border:1px solid #c2ded1;background:#edf8f1;border-radius:8px}
+.ex-decision.ex-review,.ex-decision.ex-separate{border-color:#ead6aa;background:#fff6e6}
+.ex-sources{margin-top:15px;border-top:1px solid #dce4dc;padding-top:10px;font-size:13px}
+.ex-sources summary{cursor:pointer;color:#23503f;font-weight:600}
+.ex-sources li{margin-top:5px}
+@media(max-width:700px){.ex-lanes{grid-template-columns:1fr}}
+
+.evac-stack{display:grid;gap:14px}
+.evac-section{margin-top:14px}
+.evac-counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:15px 0}
+.evac-counts div{background:#f1f7f2;border:1px solid #dce8df;border-radius:7px;display:grid;gap:3px;padding:10px}
+.evac-counts strong{font-size:22px;color:#285c4c}
+.evac-counts span,.evac-filter{font-size:12px}
+.evac-filter{display:flex;align-items:center;gap:6px}
+.evac-stack td small,.evac-stack th small{display:block;color:#54655b;margin-top:3px}
+.evac-stack button[aria-pressed=true]{background:#285c4c;color:white;border-color:#285c4c}
+.evac-levels{display:flex;flex-wrap:wrap;gap:5px}
+.evac-levels span{background:#f1f7f2;color:#284537;border-radius:4px;padding:5px 7px;font-size:12px}
+.evac-stack summary{cursor:pointer;font-size:13px;font-weight:650;margin-top:10px}
+@media(max-width:650px){.evac-counts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.evac-stack,.evac-stack>.op-panel{min-width:0}

@@ -1,0 +1,1157 @@
+{
+  "created_at": "2026-11-24T05:58:50.478412+00:00",
+  "scope": "One same-area held-out comparison against unverified OSM storey-count tags; no independent physical truth",
+  "specification": {
+    "seed": 42,
+    "fit_fraction": 0.6,
+    "calibration_fraction": 0.2,
+    "heldout_fraction": 0.2,
+    "alpha": 0.1,
+    "method": "RandomForestRegressor",
+    "parameters": {
+      "n_estimators": 128,
+      "max_depth": 6,
+      "min_samples_leaf": 3,
+      "max_features": 1.0,
+      "random_state": 42,
+      "n_jobs": 1
+    },
+    "model_selection": "Single fixed specification declared before scoring; no hyperparameter search",
+    "criterion": "At least90% of held-out community source-count labels inside interval; width/availability reported separately",
+    "baseline": "Raw GBA height /3.2, independently calibrated on the same calibration split",
+    "deployment_guard": "Unknown for any missing/nonfinite feature or any feature outside fit min/max; no narrowing from reported counts",
+    "target": "OSM building:levels positive integer storey count, not an independently verified actual floor label"
+  },
+  "dataset_sha256": "565878a7e8f2dc2ea82956ebe8026561693e719178fc0ff12073ea6ca2cf803e",
+  "split_sizes": {
+    "fit": 115,
+    "calibration": 39,
+    "heldout": 39
+  },
+  "random_forest": {
+    "all_heldout": {
+      "n": 39,
+      "mae_floors": 3.442983608078794,
+      "rmse_floors": 5.769385136231328,
+      "bias_floors": 0.781368776104757,
+      "rounded_exact_fraction": 0.3333333333333333,
+      "rounded_within_2_fraction": 0.5897435897435898,
+      "covered_n": 35,
+      "interval_coverage": 0.8974358974358975,
+      "coverage_criterion_met": false,
+      "mean_candidate_count": 22.82051282051282,
+      "max_candidate_count": 26,
+      "calibration_radius_floors": 12.645562770562773
+    },
+    "guarded_heldout": {
+      "n": 39,
+      "mae_floors": 3.442983608078794,
+      "rmse_floors": 5.769385136231328,
+      "bias_floors": 0.781368776104757,
+      "rounded_exact_fraction": 0.3333333333333333,
+      "rounded_within_2_fraction": 0.5897435897435898,
+      "covered_n": 35,
+      "interval_coverage": 0.8974358974358975,
+      "coverage_criterion_met": false,
+      "mean_candidate_count": 22.82051282051282,
+      "max_candidate_count": 26,
+      "calibration_radius_floors": 12.645562770562773,
+      "heldout_total": 39,
+      "emitted": 39,
+      "unknown": 0,
+      "coverage_all_including_unknown": 0.8974358974358975,
+      "coverage_interpretation": "Filtering by fit feature bounds can change conditional coverage; no conditional guarantee is asserted"
+    },
+    "source_highrise_count_ge_30": {
+      "n": 12,
+      "mae_floors": 6.461248023639928,
+      "rmse_floors": 8.632046912352331,
+      "bias_floors": -1.0204420971287587,
+      "rounded_exact_fraction": 0.08333333333333333,
+      "rounded_within_2_fraction": 0.25,
+      "covered_n": 9,
+      "interval_coverage": 0.75,
+      "coverage_criterion_met": false,
+      "mean_candidate_count": 25.416666666666668,
+      "max_candidate_count": 26,
+      "calibration_radius_floors": 12.645562770562773
+    },
+    "gba_height_ge_100m": {
+      "n": 11,
+      "mae_floors": 6.760799489256792,
+      "rmse_floors": 8.995176708717162,
+      "bias_floors": 1.5496060442263333,
+      "rounded_exact_fraction": 0.09090909090909091,
+      "rounded_within_2_fraction": 0.2727272727272727,
+      "covered_n": 8,
+      "interval_coverage": 0.7272727272727273,
+      "coverage_criterion_met": false,
+      "mean_candidate_count": 25.363636363636363,
+      "max_candidate_count": 26,
+      "calibration_radius_floors": 12.645562770562773
+    }
+  },
+  "height_div_3_2_baseline": {
+    "all_heldout": {
+      "n": 39,
+      "mae_floors": 4.7654734911062775,
+      "rmse_floors": 7.852993391039457,
+      "bias_floors": 1.765433669090271,
+      "rounded_exact_fraction": 0.05128205128205128,
+      "rounded_within_2_fraction": 0.4358974358974359,
+      "covered_n": 37,
+      "interval_coverage": 0.9487179487179487,
+      "coverage_criterion_met": true,
+      "mean_candidate_count": 32.17948717948718,
+      "max_candidate_count": 38,
+      "calibration_radius_floors": 18.828319549560547
+    },
+    "guarded_heldout": {
+      "n": 39,
+      "mae_floors": 4.7654734911062775,
+      "rmse_floors": 7.852993391039457,
+      "bias_floors": 1.765433669090271,
+      "rounded_exact_fraction": 0.05128205128205128,
+      "rounded_within_2_fraction": 0.4358974358974359,
+      "covered_n": 37,
+      "interval_coverage": 0.9487179487179487,
+      "coverage_criterion_met": true,
+      "mean_candidate_count": 32.17948717948718,
+      "max_candidate_count": 38,
+      "calibration_radius_floors": 18.828319549560547,
+      "heldout_total": 39,
+      "emitted": 39,
+      "unknown": 0,
+      "coverage_all_including_unknown": 0.9487179487179487,
+      "coverage_interpretation": "Filtering by fit feature bounds can change conditional coverage; no conditional guarantee is asserted"
+    },
+    "source_highrise_count_ge_30": {
+      "n": 12,
+      "mae_floors": 5.660072763760884,
+      "rmse_floors": 9.085384065229968,
+      "bias_floors": -0.37319831053415936,
+      "rounded_exact_fraction": 0.0,
+      "rounded_within_2_fraction": 0.3333333333333333,
+      "covered_n": 11,
+      "interval_coverage": 0.9166666666666666,
+      "coverage_criterion_met": true,
+      "mean_candidate_count": 37.833333333333336,
+      "max_candidate_count": 38,
+      "calibration_radius_floors": 18.828319549560547
+    },
+    "gba_height_ge_100m": {
+      "n": 11,
+      "mae_floors": 8.5490685376254,
+      "rmse_floors": 13.223934928733128,
+      "bias_floors": 2.811238635670055,
+      "rounded_exact_fraction": 0.0,
+      "rounded_within_2_fraction": 0.2727272727272727,
+      "covered_n": 9,
+      "interval_coverage": 0.8181818181818182,
+      "coverage_criterion_met": false,
+      "mean_candidate_count": 37.81818181818182,
+      "max_candidate_count": 38,
+      "calibration_radius_floors": 18.828319549560547
+    }
+  },
+  "worst_random_forest_cases": [
+    {
+      "key": "osm612997286CHN",
+      "source_count": 77,
+      "features": [
+        156.83221435546875,
+        2414.4012374545737,
+        186.64318271736622,
+        0.8709536545324429
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 58.55209122474747,
+      "random_forest_interval": [
+        46,
+        71
+      ],
+      "height_baseline_prediction": 49.010066986083984,
+      "height_baseline_interval": [
+        31,
+        67
+      ]
+    },
+    {
+      "key": "osm270044910CHN",
+      "source_count": 43,
+      "features": [
+        147.89768981933594,
+        2559.956372335243,
+        205.97688766720262,
+        0.7582378235466499
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 58.5510712594697,
+      "random_forest_interval": [
+        46,
+        71
+      ],
+      "height_baseline_prediction": 46.21802806854248,
+      "height_baseline_interval": [
+        28,
+        65
+      ]
+    },
+    {
+      "key": "osm193921213CHN",
+      "source_count": 8,
+      "features": [
+        124.03341674804688,
+        16239.626533477931,
+        491.9569891757434,
+        0.843202007084594
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 21.062394875090185,
+      "random_forest_interval": [
+        9,
+        33
+      ],
+      "height_baseline_prediction": 38.76044273376465,
+      "height_baseline_interval": [
+        20,
+        57
+      ]
+    },
+    {
+      "key": "osm612995514CHN",
+      "source_count": 31,
+      "features": [
+        95.2541732788086,
+        2478.409695241571,
+        323.2125593486175,
+        0.2981305676358973
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 18.24651069416695,
+      "random_forest_interval": [
+        6,
+        30
+      ],
+      "height_baseline_prediction": 29.766929149627686,
+      "height_baseline_interval": [
+        11,
+        48
+      ]
+    },
+    {
+      "key": "osm612997280CHN",
+      "source_count": 18,
+      "features": [
+        91.85517883300781,
+        3021.1935057622977,
+        226.67639625173885,
+        0.738883226123305
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 29.912229506362873,
+      "random_forest_interval": [
+        18,
+        42
+      ],
+      "height_baseline_prediction": 28.70474338531494,
+      "height_baseline_interval": [
+        10,
+        47
+      ]
+    },
+    {
+      "key": "osm852635424CHN",
+      "source_count": 32,
+      "features": [
+        104.16184997558594,
+        3732.838704360882,
+        248.9224485664895,
+        0.757043717725695
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 25.050008844336926,
+      "random_forest_interval": [
+        13,
+        37
+      ],
+      "height_baseline_prediction": 32.550578117370605,
+      "height_baseline_interval": [
+        14,
+        51
+      ]
+    },
+    {
+      "key": "osm853206481CHN",
+      "source_count": 17,
+      "features": [
+        82.68850708007812,
+        589.8683306071325,
+        122.88341156683609,
+        0.490883488162563
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 22.632165487376984,
+      "random_forest_interval": [
+        10,
+        35
+      ],
+      "height_baseline_prediction": 25.840158462524414,
+      "height_baseline_interval": [
+        8,
+        44
+      ]
+    },
+    {
+      "key": "osm612997283CHN",
+      "source_count": 39,
+      "features": [
+        129.38226318359375,
+        1972.7114724663988,
+        177.88298764090734,
+        0.7834379483615537
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 44.58253880004797,
+      "random_forest_interval": [
+        32,
+        57
+      ],
+      "height_baseline_prediction": 40.43195724487305,
+      "height_baseline_interval": [
+        22,
+        59
+      ]
+    }
+  ],
+  "heldout_predictions": [
+    {
+      "key": "osm1276338266CHN",
+      "source_count": 8,
+      "features": [
+        17.28955841064453,
+        795.5250477520749,
+        181.08716628191218,
+        0.30485152841865587
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 8.46052459740113,
+      "random_forest_interval": [
+        1,
+        21
+      ],
+      "height_baseline_prediction": 5.402987003326416,
+      "height_baseline_interval": [
+        1,
+        24
+      ]
+    },
+    {
+      "key": "osm1276338262CHN",
+      "source_count": 8,
+      "features": [
+        38.87042236328125,
+        580.651471623336,
+        172.6535575692556,
+        0.2447790990976416
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 8.126674177521105,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 12.14700698852539,
+      "height_baseline_interval": [
+        1,
+        30
+      ]
+    },
+    {
+      "key": "osm776141709CHN",
+      "source_count": 5,
+      "features": [
+        23.69236946105957,
+        1042.6635247781524,
+        143.55910219647558,
+        0.6357590890732785
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 8.572743042358907,
+      "random_forest_interval": [
+        1,
+        21
+      ],
+      "height_baseline_prediction": 7.403865456581116,
+      "height_baseline_interval": [
+        1,
+        26
+      ]
+    },
+    {
+      "key": "osm1275990731CHN",
+      "source_count": 8,
+      "features": [
+        31.781646728515625,
+        369.7211678075255,
+        86.94368083499619,
+        0.6146220477270126
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 7.78452388433917,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 9.931764602661133,
+      "height_baseline_interval": [
+        1,
+        28
+      ]
+    },
+    {
+      "key": "osm777201487CHN",
+      "source_count": 37,
+      "features": [
+        106.98197937011719,
+        1938.766939568799,
+        176.38238887699148,
+        0.7831140735551659
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 37.73492360030057,
+      "random_forest_interval": [
+        26,
+        50
+      ],
+      "height_baseline_prediction": 33.43186855316162,
+      "height_baseline_interval": [
+        15,
+        52
+      ]
+    },
+    {
+      "key": "osm1274818941CHN",
+      "source_count": 30,
+      "features": [
+        110.1043701171875,
+        572.667182117817,
+        95.75471070726637,
+        0.7848593974733042
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 35.02451558297795,
+      "random_forest_interval": [
+        23,
+        47
+      ],
+      "height_baseline_prediction": 34.407615661621094,
+      "height_baseline_interval": [
+        16,
+        53
+      ]
+    },
+    {
+      "key": "osm1276338265CHN",
+      "source_count": 8,
+      "features": [
+        17.917638778686523,
+        795.4689074095222,
+        181.0739576682063,
+        0.3048744888509782
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 8.319899597401129,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 5.599262118339539,
+      "height_baseline_interval": [
+        1,
+        24
+      ]
+    },
+    {
+      "key": "osm351762287CHN",
+      "source_count": 29,
+      "features": [
+        87.88801574707031,
+        936.5511851918782,
+        123.24192734033973,
+        0.7748620992969922
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 26.870519852196193,
+      "random_forest_interval": [
+        15,
+        39
+      ],
+      "height_baseline_prediction": 27.465004920959473,
+      "height_baseline_interval": [
+        9,
+        46
+      ]
+    },
+    {
+      "key": "osm612997280CHN",
+      "source_count": 18,
+      "features": [
+        91.85517883300781,
+        3021.1935057622977,
+        226.67639625173885,
+        0.738883226123305
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 29.912229506362873,
+      "random_forest_interval": [
+        18,
+        42
+      ],
+      "height_baseline_prediction": 28.70474338531494,
+      "height_baseline_interval": [
+        10,
+        47
+      ]
+    },
+    {
+      "key": "osm1276338227CHN",
+      "source_count": 8,
+      "features": [
+        14.81705093383789,
+        292.53707004350144,
+        83.17734855813677,
+        0.5313499289376077
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 9.29989960654533,
+      "random_forest_interval": [
+        1,
+        21
+      ],
+      "height_baseline_prediction": 4.630328416824341,
+      "height_baseline_interval": [
+        1,
+        23
+      ]
+    },
+    {
+      "key": "osm1274818942CHN",
+      "source_count": 30,
+      "features": [
+        114.21421813964844,
+        609.0712456281763,
+        118.02085400176233,
+        0.5494908374448935
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 31.21467875203092,
+      "random_forest_interval": [
+        19,
+        43
+      ],
+      "height_baseline_prediction": 35.69194316864014,
+      "height_baseline_interval": [
+        17,
+        54
+      ]
+    },
+    {
+      "key": "osm1276338249CHN",
+      "source_count": 8,
+      "features": [
+        20.33540153503418,
+        580.5871477120672,
+        172.66784386121319,
+        0.244711483559955
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 7.954471620630689,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 6.354812979698181,
+      "height_baseline_interval": [
+        1,
+        25
+      ]
+    },
+    {
+      "key": "osm852635424CHN",
+      "source_count": 32,
+      "features": [
+        104.16184997558594,
+        3732.838704360882,
+        248.9224485664895,
+        0.757043717725695
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 25.050008844336926,
+      "random_forest_interval": [
+        13,
+        37
+      ],
+      "height_baseline_prediction": 32.550578117370605,
+      "height_baseline_interval": [
+        14,
+        51
+      ]
+    },
+    {
+      "key": "osm1276338236CHN",
+      "source_count": 8,
+      "features": [
+        29.84918975830078,
+        292.453975470562,
+        83.19520370346228,
+        0.53097101532832
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 7.969949094639631,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 9.327871799468994,
+      "height_baseline_interval": [
+        1,
+        28
+      ]
+    },
+    {
+      "key": "osm1276338226CHN",
+      "source_count": 8,
+      "features": [
+        23.207969665527344,
+        292.5014744476066,
+        83.19835714602596,
+        0.53101699685607
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 7.961356813154668,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 7.252490520477295,
+      "height_baseline_interval": [
+        1,
+        26
+      ]
+    },
+    {
+      "key": "osm1276338263CHN",
+      "source_count": 8,
+      "features": [
+        24.475143432617188,
+        580.7968871118792,
+        172.67485081086085,
+        0.24478001954921033
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 7.941664700987832,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 7.648482322692871,
+      "height_baseline_interval": [
+        1,
+        26
+      ]
+    },
+    {
+      "key": "osm1276338237CHN",
+      "source_count": 8,
+      "features": [
+        40.98930358886719,
+        292.46416202303953,
+        83.19190468119551,
+        0.5310316239562963
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 8.176665181448593,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 12.809157371520996,
+      "height_baseline_interval": [
+        1,
+        31
+      ]
+    },
+    {
+      "key": "osm193921213CHN",
+      "source_count": 8,
+      "features": [
+        124.03341674804688,
+        16239.626533477931,
+        491.9569891757434,
+        0.843202007084594
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 21.062394875090185,
+      "random_forest_interval": [
+        9,
+        33
+      ],
+      "height_baseline_prediction": 38.76044273376465,
+      "height_baseline_interval": [
+        20,
+        57
+      ]
+    },
+    {
+      "key": "osm1276338254CHN",
+      "source_count": 8,
+      "features": [
+        15.567413330078125,
+        516.6756336324615,
+        181.60600096952876,
+        0.19686452095114026
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 8.743761997928098,
+      "random_forest_interval": [
+        1,
+        21
+      ],
+      "height_baseline_prediction": 4.864816665649414,
+      "height_baseline_interval": [
+        1,
+        23
+      ]
+    },
+    {
+      "key": "osm1060059833CHN",
+      "source_count": 32,
+      "features": [
+        91.49282836914062,
+        716.5011949827895,
+        118.59033825642507,
+        0.6402184232405402
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 28.524912528888457,
+      "random_forest_interval": [
+        16,
+        41
+      ],
+      "height_baseline_prediction": 28.591508865356445,
+      "height_baseline_interval": [
+        10,
+        47
+      ]
+    },
+    {
+      "key": "osm270044910CHN",
+      "source_count": 43,
+      "features": [
+        147.89768981933594,
+        2559.956372335243,
+        205.97688766720262,
+        0.7582378235466499
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 58.5510712594697,
+      "random_forest_interval": [
+        46,
+        71
+      ],
+      "height_baseline_prediction": 46.21802806854248,
+      "height_baseline_interval": [
+        28,
+        65
+      ]
+    },
+    {
+      "key": "osm822499909CHN",
+      "source_count": 8,
+      "features": [
+        20.461626052856445,
+        191.39008891119738,
+        59.04605725135605,
+        0.6898386157763388
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 6.251364700980919,
+      "random_forest_interval": [
+        1,
+        18
+      ],
+      "height_baseline_prediction": 6.394258141517639,
+      "height_baseline_interval": [
+        1,
+        25
+      ]
+    },
+    {
+      "key": "osm612997282CHN",
+      "source_count": 35,
+      "features": [
+        138.43568420410156,
+        1777.8571640214286,
+        196.74815266041145,
+        0.5771456192066913
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 39.45776859481852,
+      "random_forest_interval": [
+        27,
+        52
+      ],
+      "height_baseline_prediction": 43.26115131378174,
+      "height_baseline_interval": [
+        25,
+        62
+      ]
+    },
+    {
+      "key": "osm822499913CHN",
+      "source_count": 21,
+      "features": [
+        83.96708679199219,
+        813.8999356724962,
+        131.63994936490556,
+        0.5902085071367129
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 24.100816888059633,
+      "random_forest_interval": [
+        12,
+        36
+      ],
+      "height_baseline_prediction": 26.23971462249756,
+      "height_baseline_interval": [
+        8,
+        45
+      ]
+    },
+    {
+      "key": "osm1276338246CHN",
+      "source_count": 8,
+      "features": [
+        20.988391876220703,
+        541.782898645848,
+        132.54848407682505,
+        0.3875124196663602
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 7.973538404541224,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 6.55887246131897,
+      "height_baseline_interval": [
+        1,
+        25
+      ]
+    },
+    {
+      "key": "osm356888154CHN",
+      "source_count": 7,
+      "features": [
+        25.70895004272461,
+        976.1251463718945,
+        173.61096111337454,
+        0.4069687687792783
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 8.33419047960736,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 8.03404688835144,
+      "height_baseline_interval": [
+        1,
+        26
+      ]
+    },
+    {
+      "key": "osm1275990709CHN",
+      "source_count": 8,
+      "features": [
+        24.689285278320312,
+        517.7760644275113,
+        146.94921862383904,
+        0.3013125853925194
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 7.966599596821165,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 7.715401649475098,
+      "height_baseline_interval": [
+        1,
+        26
+      ]
+    },
+    {
+      "key": "osm1274818948CHN",
+      "source_count": 24,
+      "features": [
+        99.44245910644531,
+        792.0442322094605,
+        145.58772896257,
+        0.4695801787086717
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 26.358077741030748,
+      "random_forest_interval": [
+        14,
+        39
+      ],
+      "height_baseline_prediction": 31.07576847076416,
+      "height_baseline_interval": [
+        13,
+        49
+      ]
+    },
+    {
+      "key": "osm776898831CHN",
+      "source_count": 33,
+      "features": [
+        127.46334838867188,
+        1564.1046206599713,
+        190.4071888162096,
+        0.5421369158241399
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 33.07933896942138,
+      "random_forest_interval": [
+        21,
+        45
+      ],
+      "height_baseline_prediction": 39.83229637145996,
+      "height_baseline_interval": [
+        22,
+        58
+      ]
+    },
+    {
+      "key": "osm1276338269CHN",
+      "source_count": 17,
+      "features": [
+        68.05308532714844,
+        593.1388917214354,
+        112.77481751304413,
+        0.5860598901606059
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 19.302033149907682,
+      "random_forest_interval": [
+        7,
+        31
+      ],
+      "height_baseline_prediction": 21.266589164733887,
+      "height_baseline_interval": [
+        3,
+        40
+      ]
+    },
+    {
+      "key": "osm1276338252CHN",
+      "source_count": 8,
+      "features": [
+        15.398824691772461,
+        501.2255944859935,
+        177.11924849472726,
+        0.20077590026443184
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 8.705474547531272,
+      "random_forest_interval": [
+        1,
+        21
+      ],
+      "height_baseline_prediction": 4.812132716178894,
+      "height_baseline_interval": [
+        1,
+        23
+      ]
+    },
+    {
+      "key": "osm456331569CHN",
+      "source_count": 5,
+      "features": [
+        40.18901062011719,
+        19855.532405623686,
+        578.5195831572629,
+        0.7455130868422026
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 7.601754712301585,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 12.559065818786621,
+      "height_baseline_interval": [
+        1,
+        31
+      ]
+    },
+    {
+      "key": "osm612997283CHN",
+      "source_count": 39,
+      "features": [
+        129.38226318359375,
+        1972.7114724663988,
+        177.88298764090734,
+        0.7834379483615537
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 44.58253880004797,
+      "random_forest_interval": [
+        32,
+        57
+      ],
+      "height_baseline_prediction": 40.43195724487305,
+      "height_baseline_interval": [
+        22,
+        59
+      ]
+    },
+    {
+      "key": "osm853206481CHN",
+      "source_count": 17,
+      "features": [
+        82.68850708007812,
+        589.8683306071325,
+        122.88341156683609,
+        0.490883488162563
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 22.632165487376984,
+      "random_forest_interval": [
+        10,
+        35
+      ],
+      "height_baseline_prediction": 25.840158462524414,
+      "height_baseline_interval": [
+        8,
+        44
+      ]
+    },
+    {
+      "key": "osm1274818940CHN",
+      "source_count": 30,
+      "features": [
+        100.24856567382812,
+        803.8973980638839,
+        133.4291439172733,
+        0.5674258120296212
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 26.736335983248086,
+      "random_forest_interval": [
+        15,
+        39
+      ],
+      "height_baseline_prediction": 31.32767677307129,
+      "height_baseline_interval": [
+        13,
+        50
+      ]
+    },
+    {
+      "key": "osm612997286CHN",
+      "source_count": 77,
+      "features": [
+        156.83221435546875,
+        2414.4012374545737,
+        186.64318271736622,
+        0.8709536545324429
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 58.55209122474747,
+      "random_forest_interval": [
+        46,
+        71
+      ],
+      "height_baseline_prediction": 49.010066986083984,
+      "height_baseline_interval": [
+        31,
+        67
+      ]
+    },
+    {
+      "key": "osm1276338238CHN",
+      "source_count": 8,
+      "features": [
+        32.899864196777344,
+        292.46416201646207,
+        83.19190467912073,
+        0.5310316239708411
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 8.020730344639631,
+      "random_forest_interval": [
+        1,
+        20
+      ],
+      "height_baseline_prediction": 10.28120756149292,
+      "height_baseline_interval": [
+        1,
+        29
+      ]
+    },
+    {
+      "key": "osm269950867CHN",
+      "source_count": 24,
+      "features": [
+        87.20012664794922,
+        3496.3606542034067,
+        261.14169101736763,
+        0.644278537603716
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 21.314662832826894,
+      "random_forest_interval": [
+        9,
+        33
+      ],
+      "height_baseline_prediction": 27.25003957748413,
+      "height_baseline_interval": [
+        9,
+        46
+      ]
+    },
+    {
+      "key": "osm612995514CHN",
+      "source_count": 31,
+      "features": [
+        95.2541732788086,
+        2478.409695241571,
+        323.2125593486175,
+        0.2981305676358973
+      ],
+      "feature_admissible": true,
+      "random_forest_prediction": 18.24651069416695,
+      "random_forest_interval": [
+        6,
+        30
+      ],
+      "height_baseline_prediction": 29.766929149627686,
+      "height_baseline_interval": [
+        11,
+        48
+      ]
+    }
+  ],
+  "limitations": [
+    "Labels are community tags and can be wrong or refer to a podium rather than tower",
+    "A random split within one small area does not establish spatial generalization",
+    "Nominal conformal coverage assumes exchangeability and is not per-building confidence",
+    "Raw GBA source heights substantially understate several documented highrises",
+    "Reported floor counts are never used to shrink model intervals",
+    "Storey counts do not determine actual numbered floor labels or per-floor elevations",
+    "No physical rescue, fire, person tracking or safe evacuation performance is validated"
+  ]
+}

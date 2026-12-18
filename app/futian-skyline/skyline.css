@@ -1,0 +1,11 @@
+.skyline-page{min-height:100dvh;padding:clamp(14px,2.5vw,38px);background:#10242d;color:#eff8f8;font:16px/1.45 system-ui,sans-serif;box-sizing:border-box}
+.skyline-page header,.skyline-page figure{max-width:1600px;margin-inline:auto}
+.skyline-page header{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+.skyline-page header h1{font-size:clamp(25px,3.6vw,48px);line-height:1.1;margin:0 0 4px;letter-spacing:-.035em}
+.skyline-page header p,.skyline-page figcaption{margin:0;color:#b5ccce;font-size:14px}
+.skyline-page nav{display:flex;align-items:center;flex-wrap:wrap;gap:16px}
+.skyline-page a{color:#bfefe1;text-underline-offset:3px}
+.skyline-page .skyline-download{border:1px solid #9adaca;border-radius:6px;padding:7px 11px;text-decoration:none}
+.skyline-page figure{margin-block:0}
+.skyline-page img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #54727b;box-sizing:border-box}
+.skyline-page figcaption{padding-top:8px}

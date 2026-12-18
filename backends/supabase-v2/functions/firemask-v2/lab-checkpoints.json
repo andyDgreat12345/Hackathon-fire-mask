@@ -1,0 +1,14 @@
+{
+  "version":"exercise-floor-labels-v1",
+  "scope":"Fictional installed checkpoint labels. No physical survey, reader or device-proximity verification.",
+  "source_id":"exercise-checkpoint-reader-a",
+  "building_id":"tower-a",
+  "source_mode":"synthetic_fixture",
+  "max_age_ms":2000,
+  "checkpoints":{
+    "tower-a-cp-01":"1","tower-a-cp-02":"2","tower-a-cp-03":"3",
+    "tower-a-cp-04":"4","tower-a-cp-05":"5","tower-a-cp-06":"6",
+    "tower-a-cp-07":"7","tower-a-cp-08":"8","tower-a-cp-09":"9",
+    "tower-a-cp-10":"10","tower-a-cp-11":"11","tower-a-cp-12":"12"
+  }
+}

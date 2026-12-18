@@ -1,0 +1,416 @@
+{
+  "version": "incident-lab-answer-key-v6",
+  "provenance": "Authored exercise expectations, maintained separately from the simulator, analyzer and fusion code. Same engineering author; not an external independent review or physical ground truth.",
+  "steps": 24,
+  "alarm": {
+    "building_id": "tower-a",
+    "floor": "5",
+    "source_mode": "synthetic_fixture"
+  },
+  "floors": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "gps_loss": {
+    "ordinals": [
+      1,
+      6,
+      11,
+      16,
+      21,
+      26,
+      31,
+      36,
+      41,
+      46
+    ],
+    "from_tick": 6,
+    "through_tick": 14
+  },
+  "offline": {
+    "ordinals": [
+      2,
+      7,
+      12,
+      17,
+      22,
+      27,
+      32,
+      37,
+      42,
+      47
+    ],
+    "from_tick": 5,
+    "through_tick": 13,
+    "reconnect_tick": 14
+  },
+  "conflicting": {
+    "ordinals": [
+      3,
+      8,
+      13,
+      18,
+      23,
+      28,
+      33,
+      38,
+      43,
+      48
+    ],
+    "from_tick": 8,
+    "through_tick": 15
+  },
+  "sos": {
+    "ordinals": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      11,
+      12,
+      13,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      26,
+      27,
+      28,
+      31,
+      32,
+      33,
+      36,
+      37,
+      38,
+      41,
+      42,
+      43,
+      46,
+      47,
+      48
+    ],
+    "tick": 9
+  },
+  "exit_observer": {
+    "ordinals": [
+      4,
+      9,
+      14,
+      19,
+      24,
+      29,
+      34,
+      39,
+      44,
+      49
+    ],
+    "tick": 19
+  },
+  "reference_policy": {
+    "source_id": "exercise-height-reference-a",
+    "building_id": "tower-a",
+    "reference_id": "demo-tower-a-entry-v1",
+    "profile_revision": "demo-v1",
+    "datum": "entry_relative_m",
+    "max_age_ms": 2000,
+    "max_reference_uncertainty_m": 0.5,
+    "max_mask_uncertainty_m": 1,
+    "margin_m": 0.25
+  },
+  "height_calibration": {
+    "from_tick": 0,
+    "through_tick": 23,
+    "cases": [
+      {
+        "ordinal": 5,
+        "state": "disagreement"
+      },
+      {
+        "ordinal": 10,
+        "state": "missing"
+      },
+      {
+        "ordinal": 15,
+        "state": "stale"
+      },
+      {
+        "ordinal": 20,
+        "state": "reference_mismatch"
+      }
+    ]
+  },
+  "checkpoint_policy": {
+    "source_id": "exercise-checkpoint-reader-a",
+    "registry_version": "exercise-floor-labels-v1",
+    "building_id": "tower-a",
+    "max_age_ms": 2000,
+    "labels": {
+      "tower-a-cp-01": "1",
+      "tower-a-cp-02": "2",
+      "tower-a-cp-03": "3",
+      "tower-a-cp-04": "4",
+      "tower-a-cp-05": "5",
+      "tower-a-cp-06": "6",
+      "tower-a-cp-07": "7",
+      "tower-a-cp-08": "8",
+      "tower-a-cp-09": "9",
+      "tower-a-cp-10": "10",
+      "tower-a-cp-11": "11",
+      "tower-a-cp-12": "12"
+    }
+  },
+  "common_height_bias": {
+    "cases": [
+      {
+        "ordinal": 5,
+        "state": "disagreement"
+      },
+      {
+        "ordinal": 10,
+        "state": "stale"
+      },
+      {
+        "ordinal": 15,
+        "state": "reference_mismatch"
+      },
+      {
+        "ordinal": 20,
+        "state": "missing"
+      }
+    ]
+  },
+  "ranging_policy": {
+    "plan_version": "exercise-anchor-plan-v1",
+    "placement_source": "exercise-placement-surveyor-a",
+    "ranging_source": "exercise-ranging-service-a",
+    "max_range_uncertainty_m": 0.1,
+    "range_margin_m": 0.02,
+    "max_age_ms": 2000,
+    "anchors": {
+      "A1": [
+        0,
+        0,
+        0
+      ],
+      "A2": [
+        20,
+        0,
+        0
+      ],
+      "A3": [
+        0,
+        20,
+        0
+      ],
+      "A4": [
+        20,
+        20,
+        36
+      ],
+      "A5": [
+        10,
+        10,
+        36
+      ]
+    },
+    "floor_levels": [
+      0,
+      4.3,
+      7.4,
+      10.5,
+      13.6,
+      16.7,
+      19.8,
+      22.9,
+      26,
+      29.1,
+      32.2,
+      35.3
+    ]
+  },
+  "placement_proximity": {
+    "cases": [
+      {
+        "ordinal": 5,
+        "state": "placement_mismatch"
+      },
+      {
+        "ordinal": 10,
+        "state": "not_near"
+      },
+      {
+        "ordinal": 15,
+        "state": "mask_mismatch"
+      },
+      {
+        "ordinal": 20,
+        "state": "challenge_mismatch"
+      },
+      {
+        "ordinal": 25,
+        "state": "placement_missing"
+      },
+      {
+        "ordinal": 30,
+        "state": "proximity_missing"
+      },
+      {
+        "ordinal": 35,
+        "state": "placement_mismatch"
+      },
+      {
+        "ordinal": 40,
+        "state": "range_invalid"
+      },
+      {
+        "ordinal": 45,
+        "state": "mask_mismatch"
+      },
+      {
+        "ordinal": 50,
+        "state": "range_invalid"
+      }
+    ]
+  },
+  "device_auth": {
+    "cases": [
+      {
+        "ordinal": 5,
+        "state": "mask_rejected"
+      },
+      {
+        "ordinal": 10,
+        "state": "anchor_rejected"
+      },
+      {
+        "ordinal": 15,
+        "state": "mask_rejected"
+      },
+      {
+        "ordinal": 20,
+        "state": "mask_rejected"
+      },
+      {
+        "ordinal": 25,
+        "state": "mask_rejected"
+      },
+      {
+        "ordinal": 30,
+        "state": "anchor_rejected"
+      },
+      {
+        "ordinal": 35,
+        "state": "anchor_rejected"
+      },
+      {
+        "ordinal": 40,
+        "state": "mask_rejected"
+      },
+      {
+        "ordinal": 45,
+        "state": "anchor_rejected"
+      },
+      {
+        "ordinal": 50,
+        "state": "mask_rejected"
+      }
+    ]
+  },
+  "independent_checks": {
+    "cases": [
+      {
+        "ordinal": 5,
+        "state": "disagreement"
+      },
+      {
+        "ordinal": 10,
+        "state": "stale"
+      },
+      {
+        "ordinal": 15,
+        "state": "identity_mismatch"
+      },
+      {
+        "ordinal": 20,
+        "state": "missing"
+      },
+      {
+        "ordinal": 25,
+        "state": "ambiguous"
+      },
+      {
+        "ordinal": 30,
+        "state": "disagreement"
+      },
+      {
+        "ordinal": 35,
+        "state": "ambiguous"
+      },
+      {
+        "ordinal": 40,
+        "state": "transition_unconfirmed",
+        "from_tick": 1
+      },
+      {
+        "ordinal": 45,
+        "state": "stale"
+      },
+      {
+        "ordinal": 50,
+        "state": "disagreement"
+      }
+    ]
+  }
+}

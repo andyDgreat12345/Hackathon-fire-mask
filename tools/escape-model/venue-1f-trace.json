@@ -1,0 +1,1232 @@
+{
+  "building": "Shenzhen Convention & Exhibition Center",
+  "floor": "1F",
+  "coordinates": "Registered 1F image pixels, x right and y down",
+  "sheetSize": [
+    4516,
+    3195
+  ],
+  "halls": [
+    {
+      "id": 1,
+      "label": "Hall 1",
+      "bounds": [
+        1364,
+        1793,
+        2772,
+        2484
+      ],
+      "origin": [
+        2050,
+        2130
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Hall 2",
+      "bounds": [
+        482,
+        1793,
+        1185,
+        2484
+      ],
+      "origin": [
+        837,
+        2130
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Hall 3",
+      "bounds": [
+        482,
+        901,
+        843,
+        1548
+      ],
+      "origin": [
+        660,
+        1150
+      ]
+    },
+    {
+      "id": 4,
+      "label": "Hall 4",
+      "bounds": [
+        843,
+        901,
+        1185,
+        1548
+      ],
+      "origin": [
+        1014,
+        1190
+      ]
+    },
+    {
+      "id": 5,
+      "label": "Hall 5 · Multipurpose Hall",
+      "bounds": [
+        1388,
+        951,
+        1704,
+        1322
+      ],
+      "origin": [
+        1535,
+        1150
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Hall 6",
+      "bounds": [
+        2401,
+        901,
+        2770,
+        1548
+      ],
+      "origin": [
+        2580,
+        1190
+      ]
+    },
+    {
+      "id": 7,
+      "label": "Hall 7",
+      "bounds": [
+        2934,
+        901,
+        3283,
+        1548
+      ],
+      "origin": [
+        3108,
+        1190
+      ]
+    },
+    {
+      "id": 8,
+      "label": "Hall 8",
+      "bounds": [
+        3283,
+        901,
+        3633,
+        1548
+      ],
+      "origin": [
+        3456,
+        1190
+      ]
+    },
+    {
+      "id": 9,
+      "label": "Hall 9",
+      "bounds": [
+        2934,
+        1793,
+        3633,
+        2484
+      ],
+      "origin": [
+        3283,
+        2140
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": 1,
+      "label": "North Gate 1",
+      "point": [
+        927.6,
+        498.2
+      ],
+      "routeEvidence": true,
+      "personnelSheetPoint": [
+        1056,
+        449
+      ],
+      "evidence": "Outbound arrow on the operator personnel sheet"
+    },
+    {
+      "id": 2,
+      "label": "North Gate 2",
+      "point": [
+        1267.5,
+        568.4
+      ],
+      "routeEvidence": false,
+      "personnelSheetPoint": [
+        1400,
+        520
+      ],
+      "evidence": "Numbered marker without a resolved outbound arrow"
+    },
+    {
+      "id": 3,
+      "label": "North Gate 3",
+      "point": [
+        1814.8,
+        481.4
+      ],
+      "routeEvidence": true,
+      "personnelSheetPoint": [
+        1954,
+        432
+      ],
+      "evidence": "Outbound arrow on the operator personnel sheet"
+    },
+    {
+      "id": 4,
+      "label": "North Gate 4",
+      "point": [
+        2304.8,
+        482.4
+      ],
+      "routeEvidence": true,
+      "personnelSheetPoint": [
+        2450,
+        433
+      ],
+      "evidence": "Outbound arrow on the operator personnel sheet"
+    },
+    {
+      "id": 5,
+      "label": "North Gate 5",
+      "point": [
+        2838.3,
+        568.4
+      ],
+      "routeEvidence": false,
+      "personnelSheetPoint": [
+        2990,
+        520
+      ],
+      "evidence": "Numbered marker without a resolved outbound arrow"
+    },
+    {
+      "id": 6,
+      "label": "North Gate 6",
+      "point": [
+        3189.0,
+        513.1
+      ],
+      "routeEvidence": true,
+      "personnelSheetPoint": [
+        3345,
+        464
+      ],
+      "evidence": "Outbound arrow on the operator personnel sheet"
+    },
+    {
+      "id": 7,
+      "label": "East Gate 7",
+      "point": [
+        4004.1,
+        1686.5
+      ],
+      "routeEvidence": true,
+      "personnelSheetPoint": [
+        4170,
+        1651
+      ],
+      "evidence": "Outbound arrow on the operator personnel sheet"
+    },
+    {
+      "id": 8,
+      "label": "South Gate 8",
+      "point": [
+        2850.2,
+        2852.0
+      ],
+      "routeEvidence": true,
+      "personnelSheetPoint": [
+        3002,
+        2830
+      ],
+      "evidence": "Outbound arrow on the operator personnel sheet"
+    },
+    {
+      "id": 9,
+      "label": "South Gate 9",
+      "point": [
+        1281.3,
+        2852.0
+      ],
+      "routeEvidence": true,
+      "personnelSheetPoint": [
+        1414,
+        2830
+      ],
+      "evidence": "Outbound arrow on the operator personnel sheet"
+    },
+    {
+      "id": 10,
+      "label": "West Gate 10",
+      "point": [
+        141.2,
+        1686.5
+      ],
+      "routeEvidence": true,
+      "personnelSheetPoint": [
+        260,
+        1651
+      ],
+      "evidence": "Outbound arrow on the operator personnel sheet"
+    }
+  ],
+  "paths": [
+    {
+      "id": "hall-1-gate-9",
+      "hall": 1,
+      "gate": 9,
+      "door": "Hall 1 west-side opening",
+      "points": [
+        [
+          2050,
+          2130
+        ],
+        [
+          2046.0,
+          2105.6
+        ],
+        [
+          1748.6,
+          2105.6
+        ],
+        [
+          1319.8,
+          2105.6
+        ],
+        [
+          1281.3,
+          2155.1
+        ],
+        [
+          1281.3,
+          2733.4
+        ],
+        [
+          1281.3,
+          2852.0
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "Centerline approximation for exercise use. Individual door markings and current open status are unverified.",
+      "egressSheetLeg": [
+        [
+          2188,
+          2075
+        ],
+        [
+          1887,
+          2075
+        ],
+        [
+          1453,
+          2075
+        ],
+        [
+          1414,
+          2125
+        ],
+        [
+          1414,
+          2710
+        ],
+        [
+          1414,
+          2830
+        ]
+      ]
+    },
+    {
+      "id": "hall-1-gate-8",
+      "hall": 1,
+      "gate": 8,
+      "door": "Hall 1 east-side opening",
+      "points": [
+        [
+          2050,
+          2130
+        ],
+        [
+          2046.0,
+          2105.6
+        ],
+        [
+          2328.5,
+          2105.6
+        ],
+        [
+          2788.9,
+          2105.6
+        ],
+        [
+          2850.2,
+          2155.1
+        ],
+        [
+          2850.2,
+          2733.4
+        ],
+        [
+          2850.2,
+          2852.0
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "Centerline approximation for exercise use. Individual door markings and current open status are unverified.",
+      "egressSheetLeg": [
+        [
+          2188,
+          2075
+        ],
+        [
+          2474,
+          2075
+        ],
+        [
+          2940,
+          2075
+        ],
+        [
+          3002,
+          2125
+        ],
+        [
+          3002,
+          2710
+        ],
+        [
+          3002,
+          2830
+        ]
+      ]
+    },
+    {
+      "id": "hall-2-gate-10",
+      "hall": 2,
+      "gate": 10,
+      "door": "Hall 2 west-side opening",
+      "points": [
+        [
+          837,
+          2130
+        ],
+        [
+          780.4,
+          2105.6
+        ],
+        [
+          478.1,
+          2105.6
+        ],
+        [
+          430.7,
+          2058.2
+        ],
+        [
+          430.7,
+          1686.5
+        ],
+        [
+          141.2,
+          1686.5
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "Centerline approximation for exercise use. Individual door markings and current open status are unverified.",
+      "egressSheetLeg": [
+        [
+          907,
+          2075
+        ],
+        [
+          601,
+          2075
+        ],
+        [
+          553,
+          2027
+        ],
+        [
+          553,
+          1651
+        ],
+        [
+          260,
+          1651
+        ]
+      ]
+    },
+    {
+      "id": "hall-2-gate-9",
+      "hall": 2,
+      "gate": 9,
+      "door": "Hall 2 east-side opening",
+      "points": [
+        [
+          837,
+          2130
+        ],
+        [
+          900.0,
+          2105.6
+        ],
+        [
+          1232.9,
+          2105.6
+        ],
+        [
+          1281.3,
+          2155.1
+        ],
+        [
+          1281.3,
+          2733.4
+        ],
+        [
+          1281.3,
+          2852.0
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "Centerline approximation for exercise use. Individual door markings and current open status are unverified.",
+      "egressSheetLeg": [
+        [
+          1028,
+          2075
+        ],
+        [
+          1365,
+          2075
+        ],
+        [
+          1414,
+          2125
+        ],
+        [
+          1414,
+          2710
+        ],
+        [
+          1414,
+          2830
+        ]
+      ]
+    },
+    {
+      "id": "hall-3-gate-10",
+      "hall": 3,
+      "gate": 10,
+      "door": "Hall 3 west doorway",
+      "points": [
+        [
+          660,
+          1150
+        ],
+        [
+          658.9,
+          1273.3
+        ],
+        [
+          480.1,
+          1273.3
+        ],
+        [
+          406.0,
+          1273.3
+        ],
+        [
+          406.0,
+          1686.5
+        ],
+        [
+          141.2,
+          1686.5
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "Centerline approximation for exercise use. Individual door markings and current open status are unverified.",
+      "egressSheetLeg": [
+        [
+          784,
+          1233
+        ],
+        [
+          603,
+          1233
+        ],
+        [
+          528,
+          1233
+        ],
+        [
+          528,
+          1651
+        ],
+        [
+          260,
+          1651
+        ]
+      ]
+    },
+    {
+      "id": "hall-3-gate-1",
+      "hall": 3,
+      "gate": 1,
+      "door": "Hall 3 north doorway",
+      "points": [
+        [
+          660,
+          1150
+        ],
+        [
+          612.5,
+          1149.7
+        ],
+        [
+          575.9,
+          1149.7
+        ],
+        [
+          575.9,
+          900.6
+        ],
+        [
+          575.9,
+          792.8
+        ],
+        [
+          927.6,
+          792.8
+        ],
+        [
+          927.6,
+          498.2
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "Centerline approximation for exercise use. Individual door markings and current open status are unverified.",
+      "egressSheetLeg": [
+        [
+          737,
+          1108
+        ],
+        [
+          700,
+          1108
+        ],
+        [
+          700,
+          856
+        ],
+        [
+          700,
+          747
+        ],
+        [
+          1056,
+          747
+        ],
+        [
+          1056,
+          449
+        ]
+      ]
+    },
+    {
+      "id": "hall-4-gate-1",
+      "hall": 4,
+      "gate": 1,
+      "door": "Hall 4 north opening",
+      "points": [
+        [
+          1014,
+          1190
+        ],
+        [
+          997.8,
+          1042.9
+        ],
+        [
+          927.6,
+          1042.9
+        ],
+        [
+          927.6,
+          899.6
+        ],
+        [
+          927.6,
+          792.8
+        ],
+        [
+          927.6,
+          498.2
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "Centerline approximation for exercise use. Individual door markings and current open status are unverified.",
+      "egressSheetLeg": [
+        [
+          1127,
+          1000
+        ],
+        [
+          1056,
+          1000
+        ],
+        [
+          1056,
+          855
+        ],
+        [
+          1056,
+          747
+        ],
+        [
+          1056,
+          449
+        ]
+      ]
+    },
+    {
+      "id": "hall-5-gate-3",
+      "hall": 5,
+      "gate": 3,
+      "door": "Hall 5 east-side opening",
+      "points": [
+        [
+          1535,
+          1150
+        ],
+        [
+          1583.6,
+          1275.3
+        ],
+        [
+          1712.1,
+          1275.3
+        ],
+        [
+          1762.4,
+          1230.8
+        ],
+        [
+          1762.4,
+          905.5
+        ],
+        [
+          1797.0,
+          800.7
+        ],
+        [
+          1814.8,
+          721.7
+        ],
+        [
+          1814.8,
+          481.4
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "The joining leg from the modeled hall start and the east-side opening is schematic. The named Gate 3 is the operator sheet marker.",
+      "egressSheetLeg": [
+        [
+          1720,
+          1235
+        ],
+        [
+          1850,
+          1235
+        ],
+        [
+          1901,
+          1190
+        ],
+        [
+          1901,
+          861
+        ],
+        [
+          1936,
+          755
+        ],
+        [
+          1954,
+          675
+        ],
+        [
+          1954,
+          432
+        ]
+      ]
+    },
+    {
+      "id": "hall-6-gate-4",
+      "hall": 6,
+      "gate": 4,
+      "door": "Hall 6 west-side opening",
+      "points": [
+        [
+          2580,
+          1190
+        ],
+        [
+          2580.5,
+          1275.3
+        ],
+        [
+          2403.6,
+          1275.3
+        ],
+        [
+          2350.3,
+          1231.8
+        ],
+        [
+          2350.3,
+          922.3
+        ],
+        [
+          2329.5,
+          832.4
+        ],
+        [
+          2304.8,
+          751.3
+        ],
+        [
+          2304.8,
+          482.4
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "Centerline approximation for exercise use. Individual door markings and current open status are unverified.",
+      "egressSheetLeg": [
+        [
+          2729,
+          1235
+        ],
+        [
+          2550,
+          1235
+        ],
+        [
+          2496,
+          1191
+        ],
+        [
+          2496,
+          878
+        ],
+        [
+          2475,
+          787
+        ],
+        [
+          2450,
+          705
+        ],
+        [
+          2450,
+          433
+        ]
+      ]
+    },
+    {
+      "id": "hall-7-gate-6",
+      "hall": 7,
+      "gate": 6,
+      "door": "Hall 7 north opening",
+      "points": [
+        [
+          3108,
+          1190
+        ],
+        [
+          3114.9,
+          1043.9
+        ],
+        [
+          3189.0,
+          1043.9
+        ],
+        [
+          3189.0,
+          898.6
+        ],
+        [
+          3189.0,
+          793.8
+        ],
+        [
+          3189.0,
+          513.1
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "Centerline approximation for exercise use. Individual door markings and current open status are unverified.",
+      "egressSheetLeg": [
+        [
+          3270,
+          1001
+        ],
+        [
+          3345,
+          1001
+        ],
+        [
+          3345,
+          854
+        ],
+        [
+          3345,
+          748
+        ],
+        [
+          3345,
+          464
+        ]
+      ]
+    },
+    {
+      "id": "hall-8-gate-7",
+      "hall": 8,
+      "gate": 7,
+      "door": "Hall 8 east-side opening",
+      "points": [
+        [
+          3456,
+          1190
+        ],
+        [
+          3470.6,
+          1274.3
+        ],
+        [
+          3643.5,
+          1274.3
+        ],
+        [
+          3693.9,
+          1319.7
+        ],
+        [
+          3693.9,
+          1686.5
+        ],
+        [
+          4004.1,
+          1686.5
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "Centerline approximation for exercise use. Individual door markings and current open status are unverified.",
+      "egressSheetLeg": [
+        [
+          3630,
+          1234
+        ],
+        [
+          3805,
+          1234
+        ],
+        [
+          3856,
+          1280
+        ],
+        [
+          3856,
+          1651
+        ],
+        [
+          4170,
+          1651
+        ]
+      ]
+    },
+    {
+      "id": "hall-8-gate-6",
+      "hall": 8,
+      "gate": 6,
+      "door": "Hall 8 north-side opening",
+      "points": [
+        [
+          3456,
+          1190
+        ],
+        [
+          3470.6,
+          1043.9
+        ],
+        [
+          3557.5,
+          1043.9
+        ],
+        [
+          3557.5,
+          896.6
+        ],
+        [
+          3599.0,
+          844.2
+        ],
+        [
+          3579.3,
+          795.8
+        ],
+        [
+          3189.0,
+          795.8
+        ],
+        [
+          3189.0,
+          513.1
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "The north apron connection between annotated arrows is schematic and remains an exercise assumption.",
+      "egressSheetLeg": [
+        [
+          3630,
+          1001
+        ],
+        [
+          3718,
+          1001
+        ],
+        [
+          3718,
+          852
+        ],
+        [
+          3760,
+          799
+        ],
+        [
+          3740,
+          750
+        ],
+        [
+          3345,
+          750
+        ],
+        [
+          3345,
+          464
+        ]
+      ]
+    },
+    {
+      "id": "hall-9-gate-7",
+      "hall": 9,
+      "gate": 7,
+      "door": "Hall 9 east-side opening",
+      "points": [
+        [
+          3283,
+          2140
+        ],
+        [
+          3373.8,
+          2105.6
+        ],
+        [
+          3643.5,
+          2105.6
+        ],
+        [
+          3693.9,
+          2055.2
+        ],
+        [
+          3693.9,
+          1686.5
+        ],
+        [
+          4004.1,
+          1686.5
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "Centerline approximation for exercise use. Individual door markings and current open status are unverified.",
+      "egressSheetLeg": [
+        [
+          3532,
+          2075
+        ],
+        [
+          3805,
+          2075
+        ],
+        [
+          3856,
+          2024
+        ],
+        [
+          3856,
+          1651
+        ],
+        [
+          4170,
+          1651
+        ]
+      ]
+    },
+    {
+      "id": "hall-9-gate-8",
+      "hall": 9,
+      "gate": 8,
+      "door": "Hall 9 west-side opening",
+      "points": [
+        [
+          3283,
+          2140
+        ],
+        [
+          3203.8,
+          2105.6
+        ],
+        [
+          2907.5,
+          2105.6
+        ],
+        [
+          2850.2,
+          2150.1
+        ],
+        [
+          2850.2,
+          2733.4
+        ],
+        [
+          2850.2,
+          2852.0
+        ]
+      ],
+      "basis": "Operator personnel diagram arrow trace with schematic connection from the synthetic hall start",
+      "limit": "Centerline approximation for exercise use. Individual door markings and current open status are unverified.",
+      "egressSheetLeg": [
+        [
+          3360,
+          2075
+        ],
+        [
+          3060,
+          2075
+        ],
+        [
+          3002,
+          2120
+        ],
+        [
+          3002,
+          2710
+        ],
+        [
+          3002,
+          2830
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "floorPlan": {
+      "url": "https://www.szcec.com/thinkitcmsresource/image/20241119/1043460802889121792.jpg",
+      "sha256": "ac474edd8f1ab19545731c39cfaf21442d75c735fd0bf25a29f81a691d62a2ca",
+      "role": "1F geometry"
+    },
+    "personnelMap": {
+      "url": "https://www.szcec.com/thinkitcmsresource/image/20241119/1043460981822324736.jpg",
+      "sha256": "2084a2234a616ff9a067bcba06e9241a444bb80a969d1dc516bde9ec78443ad6",
+      "role": "Door and gate routes"
+    },
+    "safetyMap": {
+      "url": "https://www.szcec.com/thinkitcmsresource/image/20241119/1043461152597606400.jpg",
+      "sha256": "d0e55792220c69c8d975f9f3736ee2066060c89e4ab3afa30f9f72e2b437943a",
+      "role": "Exterior walkways and door corroboration"
+    },
+    "registration": {
+      "controlPairs": [
+        [
+          492,
+          865,
+          615,
+          820
+        ],
+        [
+          1140,
+          865,
+          1271,
+          820
+        ],
+        [
+          480,
+          1640,
+          603,
+          1604
+        ],
+        [
+          820,
+          1560,
+          947,
+          1523
+        ]
+      ],
+      "checkPairs": [
+        [
+          520,
+          882,
+          644,
+          837
+        ],
+        [
+          791,
+          870,
+          918,
+          825
+        ],
+        [
+          1003,
+          876,
+          1132,
+          831
+        ],
+        [
+          680,
+          1658,
+          806,
+          1622
+        ],
+        [
+          845,
+          1780,
+          972,
+          1747
+        ]
+      ],
+      "scale": [
+        1.0122042071328916,
+        1.0115701338731196
+      ],
+      "offset": [
+        117.05431617159039,
+        -55.010189998619595
+      ],
+      "maxCheckErrorPx": 1.463,
+      "fieldVerified": false
+    },
+    "notes": [
+      "One-floor exercise model derived from the 1F plan and the personnel evacuation diagram. The hall bounds are approximate plan-space envelopes, not a survey or current event partition layout.",
+      "A published gate numeral alone does not establish a traversable edge. The 1F image shows outward arrows for Gates 1, 3, 4, 6, 7, 8, 9 and 10. Gates 2 and 5 have markers but are withheld from routing.",
+      "These routes are candidate centerlines from a synthetic point inside each hall. Interior joins, transitions across open aprons, accessibility, current door state, exit capacity and temporary partitions need venue verification.",
+      "Halls 4, 5, 6 and 7 have one independently interpretable candidate in this trace. No second path is inferred through unregistered joins.",
+      "Existing Hall 3 registration was checked against local western landmarks. It is used as a provisional full-sheet rendering transform; registration elsewhere has not been independently surveyed.",
+      "Prepared for a hypothetical scenario. No live GPS or live hazard location is implied."
+    ]
+  }
+}

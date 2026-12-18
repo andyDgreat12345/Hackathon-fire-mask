@@ -1,0 +1,31 @@
+{
+  "name": "Shenzhen Convention & Exhibition Center · Hall 3",
+  "source": "https://www.szcec.com/szcec/cn-download/download/index.html",
+  "floorPlan": {"url":"https://www.szcec.com/thinkitcmsresource/image/20241119/1043460802889121792.jpg","sha256":"ac474edd8f1ab19545731c39cfaf21442d75c735fd0bf25a29f81a691d62a2ca","role":"1F geometry"},
+  "personnelMap": {"url":"https://www.szcec.com/thinkitcmsresource/image/20241119/1043460981822324736.jpg","sha256":"2084a2234a616ff9a067bcba06e9241a444bb80a969d1dc516bde9ec78443ad6","role":"Door and gate routes"},
+  "safetyMap": {"url":"https://www.szcec.com/thinkitcmsresource/image/20241119/1043461152597606400.jpg","sha256":"d0e55792220c69c8d975f9f3736ee2066060c89e4ab3afa30f9f72e2b437943a","role":"Exterior walkways and door corroboration"},
+  "registration": {
+    "controlPairs":[[492,865,615,820],[1140,865,1271,820],[480,1640,603,1604],[820,1560,947,1523]],
+    "checkPairs":[[520,882,644,837],[791,870,918,825],[1003,876,1132,831],[680,1658,806,1622],[845,1780,972,1747]],
+    "scale":[1.0122042071328916,1.0115701338731196],
+    "offset":[117.05431617159039,-55.010189998619595],
+    "maxCheckErrorPx":1.463,
+    "fieldVerified":false
+  },
+  "display":{"origin":[480,900],"unitsPerPixel":0.12,"crop":[128,455,1010,1750]},
+  "floor":{"id":1,"label":"1F · Ground level","z":0},
+  "start":{"room":1,"point":[660,1150]},
+  "rooms":[
+    {"id":1,"label":"Hall 3","storey":1,"polygon":[[482,901],[843,901],[843,1548],[482,1548],[482,901]]},
+    {"id":2,"label":"West exterior walkway","storey":1,"polygon":[[372,1200],[482,1200],[482,1713],[137,1713],[137,1659],[372,1659],[372,1200]]},
+    {"id":3,"label":"North exterior walkway","storey":1,"polygon":[[480,770],[899,770],[899,490],[958,490],[958,824],[620,824],[620,901],[546,901],[546,824],[480,824],[480,770]]}
+  ],
+  "wallSegments":[[[482,901],[482,1256]],[[482,1290],[482,1548]],[[843,901],[843,1548]],[[482,901],[555,901]],[[597,901],[731,901]],[[764,901],[843,901]]],
+  "projections":[[482,847,545,901],[608,847,654,901],[686,847,727,901],[775,847,824,901]],
+  "edges":[
+    {"id":"hall-west-door","kind":"door","label":"Hall 3 west doorway","rooms":[1,2],"sourcePoint":[482,1273],"line":[[660,1150],[660,1273],[482,1273],[406,1273]],"prompt":"From the Hall 3 marker, use the west doorway."},
+    {"id":"hall-north-door","kind":"door","label":"Hall 3 north doorway","rooms":[1,3],"sourcePoint":[576,901],"line":[[660,1150],[576,1150],[576,901],[576,793]],"prompt":"From the Hall 3 marker, use the north doorway."},
+    {"id":"west-10","kind":"exit","label":"West Gate 10","rooms":[2],"sourcePoint":[141,1687],"line":[[406,1273],[406,1687],[141,1687]],"publishedArrow":[260,1651],"prompt":"Follow the west exterior walkway to Gate 10."},
+    {"id":"north-1","kind":"exit","label":"North Gate 1","rooms":[3],"sourcePoint":[928,498],"line":[[576,793],[928,793],[928,498]],"publishedArrow":[1056,449],"prompt":"Follow the north exterior walkway to Gate 1."}
+  ]
+}
