@@ -1,5 +1,15 @@
 # Firemask Refinement System (Fire Guardians)
 
+## Conrad Challenge · Firemask Cloud
+
+[Open the competition dashboard](https://andydgreat12345.github.io/Hackathon-fire-mask/conrad/) · [Inspect the source, database migrations and tests](https://github.com/andyDgreat12345/Hackathon-fire-mask/tree/conrad-source)
+
+Choose **Building details** to see the Convention & Exhibition Center. Select a mask to inspect its route, then switch between 3D and floor plan. The three-minute scenario repeats automatically with five simulated masks, an SOS, a fourth-floor alarm, smoke and an all-clear. **NIST tests** opens the laboratory replay panel. **Console feed** shows the separate sender’s most recent synthetic readings with their actual timestamps.
+
+The competition dashboard uses GitHub Pages and a read-only Supabase API. The building geometry and evacuation instructions are experimental. The original product concept and targets follow below.
+
+---
+
 > **Innovative technology, priceless lives saved.**
 
 This hackathon project upgrades our rapid-deployment fire escape mask with smarter sensing, faster alerts, and connected rescue coordination. Our system integrates AI flame recognition, IoT networking, and a 6-second donning workflow to maximize survival rates in residential fires.
