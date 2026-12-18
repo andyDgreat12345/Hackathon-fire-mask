@@ -12,7 +12,9 @@ const network=buildVenueSmokeNetwork(venue,graph);
 export function localScenario(now){
  const sequence=Math.floor(now/10000);
  const stage=sequence%18;
- const timestamp=new Date(sequence*10000).toISOString();
+ // Sample the simulated frame every two seconds, exactly as the demo RPC
+ // does. The 10-second frame index and detector timestamps stay independent.
+ const timestamp=new Date(Math.floor(now/2000)*2000).toISOString();
  const readings=scenarioPackets(stage).map(packet=>({
   ...packet,measured_at:timestamp,received_at:timestamp,
  }));
