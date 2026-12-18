@@ -45,6 +45,7 @@ export function NistEvidence({initiallyOpen=false,standalone=false}:{initiallyOp
   return ()=>window.clearTimeout(timer);
  },[open,playing,position,last]);
  function select(id:string){
+  if(id===scenario)return;
   setPlaying(false);setReplay(null);setPosition(0);setError(false);setScenario(id);
  }
  return <section className="rw-nist" aria-label="NIST fire probability replay">
