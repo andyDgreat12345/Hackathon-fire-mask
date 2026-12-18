@@ -2,6 +2,7 @@
 
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {Box,Layers3,Map as MapIcon} from 'lucide-react';
+import {publicAsset} from '../../lib/operations/public-asset.mjs';
 import modelData from '../../public/models/escape/whole/venue.json';
 import {buildVenueReview,reviewVenueRoutes} from '../../lib/operations/venue-review.mjs';
 import {VenuePlan} from '../escape-model/venue/plan';
@@ -10,6 +11,10 @@ import {maskRouteColor,type Feed,type Reading} from './use-venue-feed';
 import '../escape-model/venue/venue.css';
 
 const model=modelData as unknown as VenueData;
+// The SVG plan and the WebGL textures share the deployment's asset root.
+const floorAssets:Record<string,string>=Object.fromEntries(
+ model.floors.filter(floor=>floor.image).map(floor=>[floor.image!,publicAsset(floor.image!)])
+);
 const graph=buildVenueReview(model);
 const emptySmoke:SmokeMap={cells:[],rooms:[],flights:[]};
 const referenceStarts:Record<string,string>={
@@ -66,7 +71,7 @@ export function VenueBuildingMap({feed,selected,subject}:{
   element.addEventListener('webglcontextlost',fallback,true);
   import('../escape-model/venue/scene.mjs').then(module=>{
    if(!active)return;
-   scene.current=module.mountVenueScene(element,model,undefined,()=>{});
+   scene.current=module.mountVenueScene(element,model,floorAssets,()=>{});
    scene.current.update(latest.current);
   }).catch(()=>{if(active)setFailed(true);});
   return ()=>{
@@ -92,7 +97,7 @@ export function VenueBuildingMap({feed,selected,subject}:{
    </div>
   </div>
   <div className="rw-building-stage">
-   {mapPlan?<VenuePlan model={model} floor={floor} selected={route} options={[]} closed={[]} fire={fire}
+   {mapPlan?<VenuePlan model={model} assets={floorAssets} floor={floor} selected={route} options={[]} closed={[]} fire={fire}
     fix={null} activeFloor={undefined} displayRoutes={false} door={door} placeMode={null}
     place={()=>{}} markers={[]} pick={()=>{}} historical={false} air={{regions:[],observations:[]}}
     smoke={smoke} roomSOS={false} fleet={fleet} referenceRoutes={referenceRoutes} maskPaths={maskPaths} routeColor={routeColor}/>:
